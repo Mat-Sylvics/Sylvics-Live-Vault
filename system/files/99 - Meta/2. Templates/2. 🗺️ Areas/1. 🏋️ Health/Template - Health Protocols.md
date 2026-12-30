@@ -11,12 +11,12 @@ Timing:
   - Morning
 Favorite: false
 Stack_Ingredients: []
-cover: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=2070&auto=format&fit=crop"
+cover: ""
 cssclasses:
   - dashboard
 sylvics-fullscreen: true
-Mechanism: "Briefly explain the biological rationale behind this protocol. What does it optimize?"
-Execution_Rules: "- Step 1: ...\n- Step 2: ..."
+Mechanism: ""
+Execution_Rules: ""
 sylvics-up: "[[3. Health Protocols Tracker]]"
 syl-icon: ⚕️
 Dashboard_Header_Color: "#06b6d4"

@@ -1,15 +1,15 @@
 ---
-cover: '""'
+cover: ''
 tags:
   - bucket-list
 BucketList_Status: 📥 Dream
 date: <% tp.file.creation_date("YYYY-MM-DD") %>
-Location: '""'
-Idea: '""'
-Inspiration: '""'
-Vision: '""'
-Execution: '""'
-Memory: '""'
+Location: ''
+Idea: ''
+Inspiration: ''
+Vision: ''
+Execution: ''
+Memory: ''
 sylvics-fullscreen: true
 Dashboard_Prefix: BUCKET LIST
 Header_Schema:

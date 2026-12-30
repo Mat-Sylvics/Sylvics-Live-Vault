@@ -1,0 +1,10 @@
+{
+    "id": "sylvics-core",
+    "name": "Sylvics Core",
+    "version": "0.9.7",
+    "minAppVersion": "1.12.2",
+    "description": "The engine of the Sylvics vault: its dashboards, the graph and Sage. The vault needs it to work.",
+    "author": "Sylvics",
+    "authorUrl": "",
+    "isDesktopOnly": false
+}

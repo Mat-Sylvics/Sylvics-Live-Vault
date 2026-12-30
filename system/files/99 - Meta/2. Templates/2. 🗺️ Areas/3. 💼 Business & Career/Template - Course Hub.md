@@ -15,7 +15,7 @@ Instructor:
 URL: 
 Cover: "Futuristic Neon Classroom.png"
 Progress: 0
-Semester: "Fall 2026"
+Semester: ""
 Course_Type: 🏛️ Core
 End_Date:
 Total_Time: 0

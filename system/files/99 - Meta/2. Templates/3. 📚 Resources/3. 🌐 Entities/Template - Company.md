@@ -1,10 +1,9 @@
 ---
 ContentType: Company
-Type: Technology Company
-Favorite: true
+Type: ""
+Favorite: false
 tags:
 - company
-- technology
 sylvics-up: '[[🏢 0. Companies & Brands Masterpage]]'
 sylvics-fullscreen: true
 Dashboard_Prefix: COMPANY

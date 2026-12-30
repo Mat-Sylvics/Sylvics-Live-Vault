@@ -3,7 +3,7 @@ tags:
   - routine
   - home/maintenance
 Status: Active
-Next_Due: 2026-09-01
+Next_Due:
 Recurrence: 1 month
 Checklist:
   - text: "Example step 1"

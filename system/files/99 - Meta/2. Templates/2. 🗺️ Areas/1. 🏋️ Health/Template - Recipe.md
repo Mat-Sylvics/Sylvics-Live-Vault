@@ -14,11 +14,7 @@ Favorite: false
 Recipe_Difficulty: ""
 cssclasses:
   - dashboard
-Instructions: |
-  1. Prep: Gather your ingredients.
-  2. Cook: Prepare according to standard methods.
-  3. Assemble: Combine beautifully in a bowl or plate.
-  4. Serve: Enjoy your macro-friendly meal!
+Instructions: ""
 gallery: []
 Header_Schema:
 - color: '#34d399'

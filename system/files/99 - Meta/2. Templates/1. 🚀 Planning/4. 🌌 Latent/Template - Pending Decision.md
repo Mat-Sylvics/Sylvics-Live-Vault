@@ -1,14 +1,14 @@
 ---
 syl-icon: ⚖️
-cover: '""'
-Brainstorming: '""'
+cover: ''
+Brainstorming: ''
 tags:
   - pending-decision
   - latent
 DecisionToMake_Status: 🧊 On Ice
 due-date: <% tp.file.creation_date("YYYY-MM-DD") %>
 revisit_date: ""
-Question: '""'
+Question: ''
 Resources: []
 
 

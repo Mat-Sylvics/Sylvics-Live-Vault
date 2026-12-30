@@ -378,7 +378,7 @@ Dashboard_Layout:
     label: LECTURES
     key: ""
     type: custom_dataview
-    folder: "00. Courses Masterpage"
+    folder: "1. Courses"
     options:
       - TABLE WITHOUT ID file.link AS "Lecture", Lecture_Status AS "Status", Mastery, Last_Review AS "Reviewed" FROM "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures" WHERE Lecture_Status AND contains(string(this.Related_Course), "00. " + regexreplace(file.folder, "^.*/", "") + " Hub") SORT Last_Review ASC LIMIT 30
     options2: []

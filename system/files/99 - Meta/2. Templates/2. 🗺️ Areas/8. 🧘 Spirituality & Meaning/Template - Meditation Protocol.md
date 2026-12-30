@@ -1,6 +1,6 @@
 ---
 Type: Protocol
-Intent: Nervous System Reset
+Intent: ""
 Difficulty: Beginner
 syl-icon: 🪷
 Status: Active
@@ -14,9 +14,7 @@ sylvics-up: "[[3. Meditation Protocols Manager]]"
 sylvics-forward: ""
 sylvics-backward: ""
 Related_Files: []
-Resources:
-  - text: New Resource
-    url: ""
+Resources: []
 Action_Items: []
 Resources_Urls: []
 Carried_By: ""
@@ -211,7 +209,7 @@ Inherit_Blueprint: ""
 Dashboard_Header_Color: "#F5C842"
 Dashboard_Prefix_Color: "#fde68a"
 Strip_Emojis: true
-Description: Non-Sleep Deep Rest (Yoga Nidra). A protocol for resetting the nervous system and recovering lost sleep.
+Description: ""
 Instructions: |+
   1. Find a quiet place to sit or lie down.
   2. Close your eyes.

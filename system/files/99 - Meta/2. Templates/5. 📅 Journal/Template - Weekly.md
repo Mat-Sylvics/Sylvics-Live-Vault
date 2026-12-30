@@ -61,11 +61,11 @@ banner-radius: 25`;
     tR += `# Not a weekly note - banner not applied`;
 }
 } %>
-date: <% moment(tp.file.title, 'YYYY-[W]ww').startOf('week').format("YYYY-MM-DD") %>
+date: <% moment(tp.file.title, 'GGGG-[W]WW').startOf('isoWeek').format("YYYY-MM-DD") %>
 journal: weekly
-journal-date: <% moment(tp.file.title, 'YYYY-[W]ww').startOf('week').format("YYYY-MM-DD") %>
-journal-start-date: <% moment(tp.file.title, 'YYYY-[W]ww').startOf('week').format("YYYY-MM-DD") %>
-journal-end-date: <% moment(tp.file.title, 'YYYY-[W]WW').isoWeekday(7).format("YYYY-MM-DD") %>
+journal-date: <% moment(tp.file.title, 'GGGG-[W]WW').startOf('isoWeek').format("YYYY-MM-DD") %>
+journal-start-date: <% moment(tp.file.title, 'GGGG-[W]WW').startOf('isoWeek').format("YYYY-MM-DD") %>
+journal-end-date: <% moment(tp.file.title, 'GGGG-[W]WW').isoWeekday(7).format("YYYY-MM-DD") %>
 alias:
 weekTheme: ""
 aiAnswer: ""

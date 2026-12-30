@@ -1,17 +1,20 @@
 {
  "format": 1,
- "version": "0.9.2",
- "released": "2026-11-04",
- "notes": "The Library Index (99 - Meta/1. System): every note you brought in from the library, by folder. The repository now holds a full copy of Sylvics' pages.",
+ "version": "0.9.7",
+ "released": "2026-12-30",
+ "notes": "These are the pages and the guide of 0.9.7. The plugin itself is updated apart: its number stands in Settings, Community plugins. If yours is 0.9.5 or lower, replace its four files once by hand (guide, page 11). They are in the zip at sylvics.app/download.",
  "files": [
   {
    "path": "00 - Atlas/00. Control Center.md",
    "policy": "merge-body",
-   "sha256": "7ac2a36fa65ed7bf3951605e80cde4b3c8275b3c1dd90847a5126e2a04267ad1",
+   "sha256": "d4cf2bc1a12d08492a1dbbf8550780849652b141af98b1c593dac7b3c8b679fd",
    "known": [
-    "7ac2a36fa65ed7bf3951605e80cde4b3c8275b3c1dd90847a5126e2a04267ad1"
+    "2d45ff9a5e0f41f26ee95dd4d70f9edc894551dea9eeb96f91aa630e7f587dfa",
+    "7ac2a36fa65ed7bf3951605e80cde4b3c8275b3c1dd90847a5126e2a04267ad1",
+    "d4cf2bc1a12d08492a1dbbf8550780849652b141af98b1c593dac7b3c8b679fd"
    ],
-   "size": 59097
+   "size": 59878,
+   "props": "da40993feb44c1dbdf90afbcf2d976ed10aa8d3d8dd6196522d26905230c57fe"
   },
   {
    "path": "00 - Atlas/00. Homepage.md",
@@ -20,7 +23,8 @@
    "known": [
     "4ef9b0e44c1c9689f63251e8a05c9cb8ed58a5614ad145b401f985a44d61422c"
    ],
-   "size": 30426
+   "size": 30426,
+   "props": "22b2a57b1f030e080a781505179fe8aac71e1885ae35e882da836d781c89f4c0"
   },
   {
    "path": "00 - Atlas/1. ☀️ The Daily Loop/00. The Daily Loop Masterpage.md",
@@ -29,16 +33,19 @@
    "known": [
     "86da713f70609f4be21664f1abbdf1ad274d8116ff7b32ff9078f8014283a7df"
    ],
-   "size": 265
+   "size": 265,
+   "props": "31279814e5603f612c8bf73fdd908909603f46d45703978d79c00b51fefa6dc2"
   },
   {
    "path": "00 - Atlas/1. ☀️ The Daily Loop/01. North Star.md",
    "policy": "merge-body",
-   "sha256": "fb32c690aa6f30dacbc98cbbf5f003edb978ad77d73c602a880bfbf0e1ab2d5a",
+   "sha256": "ac643b4a36c36d851a6e268a58cc232a818b7db81b9024d9367f3704b1e44ede",
    "known": [
+    "ac643b4a36c36d851a6e268a58cc232a818b7db81b9024d9367f3704b1e44ede",
     "fb32c690aa6f30dacbc98cbbf5f003edb978ad77d73c602a880bfbf0e1ab2d5a"
    ],
-   "size": 466
+   "size": 467,
+   "props": "e970a00824c24f575888ef7040169b3ddfa4b4216e7c2d19b565b21df5f2fed2"
   },
   {
    "path": "00 - Atlas/1. ☀️ The Daily Loop/02. Mission Deck.md",
@@ -47,7 +54,8 @@
    "known": [
     "8154ab8bebd3ab7bc3f0c0c2936b48df3b61f2bf657854a84fb6bdf10c59498b"
    ],
-   "size": 345
+   "size": 345,
+   "props": "cd37fb71c4b44ef6490d12a93a42fc61d9b8858311e284f2d4cef5981b7fa489"
   },
   {
    "path": "00 - Atlas/1. ☀️ The Daily Loop/03. Life Review.md",
@@ -56,7 +64,8 @@
    "known": [
     "ad04f4e58fe9f719e5c4b1a9401d45d54cc784f1a5f211d9612fca390a8fdd88"
    ],
-   "size": 310
+   "size": 310,
+   "props": "df2665a463d7fceb3aeeb281f789d87173cde1ab3cd5503eb4ce319475fb4376"
   },
   {
    "path": "00 - Atlas/2. 📊 Analytics/00. Analytics Masterpage.md",
@@ -65,7 +74,8 @@
    "known": [
     "46ff6c2e0daec900e8850deb6d833da3e148ea3ea3132273cfaa2e5bee85713f"
    ],
-   "size": 380
+   "size": 380,
+   "props": "aee9964b6e928cbcdc615595038b01a6f876f104de5209ff1703a4632cdd5c18"
   },
   {
    "path": "00 - Atlas/2. 📊 Analytics/01. Body.md",
@@ -74,7 +84,8 @@
    "known": [
     "4bc79f24715d86a15d4c66820b223c063adf93e7d59038740abca7df2bd4f5bc"
    ],
-   "size": 252
+   "size": 252,
+   "props": "b3e319cf18565f51fa8ba7c8eade7b42c164b8829be6c6bbdb6b13377283f3dd"
   },
   {
    "path": "00 - Atlas/2. 📊 Analytics/02. Mind.md",
@@ -83,7 +94,8 @@
    "known": [
     "4d0e940b2a8d18251df9e78689d4fab0f0b33652f8828cac9df77629ec58eb30"
    ],
-   "size": 253
+   "size": 253,
+   "props": "65203f6ec21c1376eddab15e9b7c7ed2bc18f18e420c2fa21d00791cec2ee31c"
   },
   {
    "path": "00 - Atlas/2. 📊 Analytics/03. Habits.md",
@@ -92,7 +104,8 @@
    "known": [
     "221460a1f47a568a97097666a9b9a5f9274d8733a5ddd2bf314bc68d0bb46258"
    ],
-   "size": 258
+   "size": 258,
+   "props": "bf073db36f243ef5a12aabb6a2b349d6314c21dc70ba1486e2fea34f9de7f17e"
   },
   {
    "path": "00 - Atlas/2. 📊 Analytics/04. Work & Time.md",
@@ -101,7 +114,8 @@
    "known": [
     "f096aaffcc0ff033b157d08ed18a9492e37e8bc6469ece8f982ee826f293a4d5"
    ],
-   "size": 245
+   "size": 245,
+   "props": "288a85f600b00d42798d466007b2e77ad86c3955ef25756b633eea46eb52f751"
   },
   {
    "path": "00 - Atlas/2. 📊 Analytics/05. Money.md",
@@ -110,7 +124,8 @@
    "known": [
     "dbe02f7e0a2c24c2bd6bbf31147293091d073c7b820b725ea22cd0f06d043269"
    ],
-   "size": 255
+   "size": 255,
+   "props": "650dba7ffb8ec6dbd2ae977c1e380453191b8e08bf5af4b4e1edfb68a639419a"
   },
   {
    "path": "00 - Atlas/2. 📊 Analytics/06. People.md",
@@ -119,7 +134,8 @@
    "known": [
     "9c4ee71dd320ce7baf80981daaa3b2cd53d365d4ea28385fabad7210a88baca1"
    ],
-   "size": 257
+   "size": 257,
+   "props": "7004f907a266ecb9239024d8ee0b24a1e67441a898a9cc8de9479d4df0c1c2d8"
   },
   {
    "path": "00 - Atlas/2. 📊 Analytics/07. Learning.md",
@@ -128,7 +144,8 @@
    "known": [
     "acdb99e672f3ae3f3da5eb1205937c48cca34255a2597349d8b9173b41a36ec1"
    ],
-   "size": 261
+   "size": 261,
+   "props": "0da3620570b74e45d09027db9872195374c662472046c0614e72e08697ed878e"
   },
   {
    "path": "00 - Atlas/2. 📊 Analytics/08. Patterns.md",
@@ -137,7 +154,8 @@
    "known": [
     "89b1a35b97cbc87f4eb6d4eff3dc6262552b7e5393c2732ccce1292031649f7f"
    ],
-   "size": 240
+   "size": 240,
+   "props": "19f31ec20f4b9aa9ff1deb3487224608c06c13b9e5deed0507f76c1dc44193fa"
   },
   {
    "path": "00 - Atlas/2. 📊 Analytics/09. The Dataset.md",
@@ -146,7 +164,8 @@
    "known": [
     "5d01a335d1e9052431ae6ed395ac9869f7aa26a91c7bc826529376cf2ebf04db"
    ],
-   "size": 239
+   "size": 239,
+   "props": "80ef03573e88aca01fb6d8f130d455afc78b620bc38a639327f7393c0629bb70"
   },
   {
    "path": "00 - Atlas/3. 🗺️ Maps of Content/00. Maps of Content Masterpage.md",
@@ -155,7 +174,8 @@
    "known": [
     "06fcb337bb1fd9c8e6593ae251df7bf14c871b7d506c5b3f9ba203b7d989a527"
    ],
-   "size": 299
+   "size": 299,
+   "props": "e539684e440246a4f4862ecf6be842faa3459c1e9580804a38969348c85f1e77"
   },
   {
    "path": "00 - Atlas/4. 🧰 Tools/00. Tools Masterpage.md",
@@ -164,7 +184,8 @@
    "known": [
     "9c5979661c84362ac3bcf402c98e108546362d258cd13c05a90489ca4ecd1219"
    ],
-   "size": 211
+   "size": 211,
+   "props": "c85ef930093bf751b5ff87f7cb12c57ea168ba1014e6575b6fcb5ca19b9b264a"
   },
   {
    "path": "00 - Atlas/4. 🧰 Tools/01. Braindump.md",
@@ -173,7 +194,8 @@
    "known": [
     "af245905ac05a99330bbd78ef2b967935d5ad514681a9162ec3da88147f8af00"
    ],
-   "size": 212
+   "size": 212,
+   "props": "d08857f21d64bd33f3abf90bf0beecc6d71175e41e49f14d0959cc8cae46a415"
   },
   {
    "path": "00 - Atlas/4. 🧰 Tools/02. Inbox Processing.md",
@@ -182,7 +204,8 @@
    "known": [
     "fbb9c5ad62f523d59527de30773a4fd74981cb510a3445ee906e17a3dd76b136"
    ],
-   "size": 218
+   "size": 218,
+   "props": "0b761962045696fa27fc42ee7074abed9ab0ce5063d9daa12759bfacf6af2be4"
   },
   {
    "path": "00 - Atlas/4. 🧰 Tools/03. Shopping List.md",
@@ -191,7 +214,8 @@
    "known": [
     "a22d8eae9e06208709b40e083b7bcd6db43bc7b63e1040863c6c49c655a4878b"
    ],
-   "size": 245
+   "size": 245,
+   "props": "72ef3e22a335e911d7476b66f35831c62acae325dd7fc45c3ccc3193dce2f2c6"
   },
   {
    "path": "00 - Atlas/4. 🧰 Tools/04. Notifications Center.md",
@@ -200,7 +224,8 @@
    "known": [
     "346b7b866aec72bcf1ac09354c104f310dbc982d49df0c6cb6632d1124638617"
    ],
-   "size": 239
+   "size": 239,
+   "props": "dfbed98b4519d36863ad66b59b37926f9efc8a956c2220e5d1c5d7cb353b8597"
   },
   {
    "path": "02 - Planning/0. Planning Masterpage.md",
@@ -209,7 +234,8 @@
    "known": [
     "bf9d6c254084eaeb0900d97b7ca6dd27efac8437c230fe01fc35ec44c2d8a288"
    ],
-   "size": 223
+   "size": 223,
+   "props": "93b51d3571314d957d77314a3b9d7c44d2538e3ca6da1b34a9a48c4975f3b72f"
   },
   {
    "path": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/1. 🪞 Core Statements/🪞 0. Statements Masterpage.md",
@@ -218,7 +244,8 @@
    "known": [
     "3ace58dde1b8d68404f6143cace52ba08425bb73bd5482d86ef67ff12ff0b147"
    ],
-   "size": 270
+   "size": 270,
+   "props": "f312bd0c52e0d365275cb46764f53df0ef4143a2db214119482c3847240fc7e4"
   },
   {
    "path": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/2. 🧭 Values & Virtues/🧭 0. Values Masterpage.md",
@@ -227,7 +254,8 @@
    "known": [
     "6a871b05e6383f4a7c65a11499c1002b620d263e664c7734e26864b4fa34d5ac"
    ],
-   "size": 268
+   "size": 268,
+   "props": "7789bd22e4612d972faf2fd589ab044135a8e511b9889681210aacd24419d8be"
   },
   {
    "path": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/3. 🧠 Beliefs & Paradigms/🧠 0. Beliefs Masterpage.md",
@@ -236,7 +264,8 @@
    "known": [
     "26bad52e6943c6266f72db54bffc85dd07ee64ef0fc854af48918ba52e8f9549"
    ],
-   "size": 282
+   "size": 282,
+   "props": "113ae39e0263975b3fcecbada918fe37b3ffced971477676dac3d524a956e0dd"
   },
   {
    "path": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/4. 🕰️ Roots & Memories/🕰️ 0. Roots Masterpage.md",
@@ -245,7 +274,8 @@
    "known": [
     "3f300188ac1bd91e24c329f64719b75f717b43dc84012948db13f5d37dd68e74"
    ],
-   "size": 285
+   "size": 285,
+   "props": "f0441a37e69518bb5def1452e35d57fa2dff02c1553ea9a6038608519e9fd08a"
   },
   {
    "path": "02 - Planning/1. ⚖️ Alignment/1. 🧬 Identity/🧬 0. Identity Masterpage.md",
@@ -254,7 +284,8 @@
    "known": [
     "244dc12754fa5955c3fa6a2969f9126a70f436bcbc91679c854af2ee303a5cff"
    ],
-   "size": 282
+   "size": 282,
+   "props": "600236819abb9b22822e591a3a213ab663fa3b844e968e87f13fb9c397c97177"
   },
   {
    "path": "02 - Planning/1. ⚖️ Alignment/2. 🎭 Archetypes/🎭 0. Archetypes Masterpage.md",
@@ -263,7 +294,8 @@
    "known": [
     "fb631e48a2eb5e12929e40cf8b16471fc347705da4bd5498530552a3f902ec38"
    ],
-   "size": 258
+   "size": 258,
+   "props": "3140a6450e75d74dc339c7069e54bfde2d69b62368f15adc4a0f4449f4d5885a"
   },
   {
    "path": "02 - Planning/1. ⚖️ Alignment/3. 💭 Affirmations/💭 0. Affirmations Masterpage.md",
@@ -272,7 +304,8 @@
    "known": [
     "c515726ef86f10b2bc38a4d2f5f9035af685b3c2f97a9bdcb2b7a2e073f2b581"
    ],
-   "size": 285
+   "size": 285,
+   "props": "7a0592f22cdadf88c82432b9afe774446004aba4eb3018d25cf7648fb80ede78"
   },
   {
    "path": "02 - Planning/1. ⚖️ Alignment/⚖️ 0. Alignment Masterpage.md",
@@ -281,7 +314,8 @@
    "known": [
     "718573d86e15e8b2bfe2eef70c87905ad4db3d78495b7ad8dc55b209d941a632"
    ],
-   "size": 238
+   "size": 238,
+   "props": "e23d72baa8bb116f3db6792e7f7e3bbced0307dae40c691796e2881f43f8120a"
   },
   {
    "path": "02 - Planning/2. ♟️ Strategy/1. 🎯 Goals/🎯 0. Goals Masterpage.md",
@@ -290,7 +324,8 @@
    "known": [
     "bd1133db69fbd852ee3398493244445962e95d5322add0e4b4aef42c406761f1"
    ],
-   "size": 246
+   "size": 246,
+   "props": "2b4645007b4e8d5d4be6baf84b1f6756249337662f6e72e9dbba6137c4fcffe9"
   },
   {
    "path": "02 - Planning/2. ♟️ Strategy/2. 🔹 Habits/🔹 0. Habits Masterpage.md",
@@ -299,7 +334,8 @@
    "known": [
     "1ad474aada9a2fd576422cc46b1eb69fd4b604ab71bfc6bc12c36492c3a99cc0"
    ],
-   "size": 249
+   "size": 249,
+   "props": "305c59f77d687bf6e75dc7b92700848b265f4e95c911bd503f736b17d442e0a0"
   },
   {
    "path": "02 - Planning/2. ♟️ Strategy/3. ♦️ Skills/♦️ 0. Skills Masterpage.md",
@@ -308,7 +344,8 @@
    "known": [
     "3841372b41a83fd793ed84874d177f47a2328bddb2f2a7f1dfb97b7efa550ceb"
    ],
-   "size": 248
+   "size": 248,
+   "props": "08b247ed676f069809ab2ecaa944ec3ffe7ddcb1a4764a40a337abfc68f6fb62"
   },
   {
    "path": "02 - Planning/2. ♟️ Strategy/♟️ 0. Strategy Masterpage.md",
@@ -317,7 +354,8 @@
    "known": [
     "1e4463cd0b332802da2d12a836c6962d0fbf915e88b380ab7c25e27011cda126"
    ],
-   "size": 236
+   "size": 236,
+   "props": "239fceb6fefd0c1819a6cb93e456ec24d5bdee00ff3d945c9e0940a8ccbcf5d7"
   },
   {
    "path": "02 - Planning/3. 🚀 Execution/0. 🚀 Execution Masterpage.md",
@@ -326,7 +364,8 @@
    "known": [
     "d32acfbfaa528208032eb6f8f6884616e7a51d98e1d6d7ee93bc6496884738ac"
    ],
-   "size": 238
+   "size": 238,
+   "props": "550af0bee48a53c11e3fd0451eb7aa87c94a2086198d54ec37e21bffb9b247f7"
   },
   {
    "path": "02 - Planning/3. 🚀 Execution/1. 📂 Projects/📂 0. Projects Masterpage.md",
@@ -335,7 +374,8 @@
    "known": [
     "ad470f0a355718c73e063e93a4783acfd70332db3696bbd6dc28fc9d8136fe0d"
    ],
-   "size": 284
+   "size": 284,
+   "props": "820bf5f222668b27fb4cebb23b2a831881baee3a2aad7f85bd625e9ec1747f68"
   },
   {
    "path": "02 - Planning/3. 🚀 Execution/2. 📌 Tasks/📌 0. Tasks Masterpage.md",
@@ -344,7 +384,8 @@
    "known": [
     "df4cf4b410ac222afca614b4640651c1914ab49369e7a7c9931281c5740cfff9"
    ],
-   "size": 246
+   "size": 246,
+   "props": "8ebeb5e2cd0a8ff133f15fd920bb14e44e59ccab053b0fb26d287ad89414f9da"
   },
   {
    "path": "02 - Planning/3. 🚀 Execution/3. 📜 Decision Log/📜 0. Decision Log Masterpage.md",
@@ -353,7 +394,8 @@
    "known": [
     "1137f2dc0d1730a6844bbcd6c3f564990cd465c3ba90eb81576337e9232e54ba"
    ],
-   "size": 259
+   "size": 259,
+   "props": "3fb4495d4a40873347251920e53133b2ce461ead006f9dccb213216dd67fbd03"
   },
   {
    "path": "02 - Planning/4. 🌌 Latent/1. 🔍 Ideas & Explorations/🔍 0. Ideas Masterpage.md",
@@ -362,7 +404,8 @@
    "known": [
     "508005e11a4e7060f7d23897d30a73e6a4beca5aba9a9340f4f4f4a38c291089"
    ],
-   "size": 366
+   "size": 366,
+   "props": "7195dff941459d00c94022ac55fa3254de5c35db193cc7ee93b33c44242e59a5"
   },
   {
    "path": "02 - Planning/4. 🌌 Latent/2. ❓ Decisions to Make/❓ 0. Pending Decisions Masterpage.md",
@@ -371,7 +414,8 @@
    "known": [
     "fc2d74abcc339e5c2588f47f3670035b3525c59da3abb07fb86c828acdd41831"
    ],
-   "size": 310
+   "size": 310,
+   "props": "9fa2ca7bfe6f69755f3acfdd23f076f88695694b694e0663e5cf1fe33cde68ea"
   },
   {
    "path": "02 - Planning/4. 🌌 Latent/3. ⭐ Bucket List/⭐ 0. Bucket List Masterpage.md",
@@ -380,7 +424,8 @@
    "known": [
     "a8751c5cb18c0692f999b38990d5ac5ce6668355439d749182604e50dfcebb0d"
    ],
-   "size": 251
+   "size": 251,
+   "props": "7fae7ff5bf9ec9e405bf4c4fd86e9347db8800e409de5f42343ef20078625fcf"
   },
   {
    "path": "02 - Planning/4. 🌌 Latent/🌌 0. Latent Masterpage.md",
@@ -389,7 +434,8 @@
    "known": [
     "6b208a5ddc7d02bb16a726ffc6cb390d68822da0fe63a34c9ab40a7bb27247f5"
    ],
-   "size": 234
+   "size": 234,
+   "props": "a6793ffd85a5478739f79bdfd1a92a960529164c893fa2d545c9eec90d85c20e"
   },
   {
    "path": "03 - Areas/0. Areas Masterpage.md",
@@ -398,16 +444,19 @@
    "known": [
     "345563207003702d66beac22a3323fad051fd4b2309ae931204161ab79be10f8"
    ],
-   "size": 277
+   "size": 277,
+   "props": "33f17a2b1ab642161f1237956d92f1f0844b9ad40303709f6ab1fcf0e87f847d"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/0. Health Masterpage.md",
    "policy": "merge-body",
-   "sha256": "ad5f6c543db4d0edd5adad593a2c7a1f202a3f7c27e4953ebc553e6551c7e02a",
+   "sha256": "f12208d12a447c56915139550de9b9342004260f76143ef009ec8d85e20903d5",
    "known": [
-    "ad5f6c543db4d0edd5adad593a2c7a1f202a3f7c27e4953ebc553e6551c7e02a"
+    "ad5f6c543db4d0edd5adad593a2c7a1f202a3f7c27e4953ebc553e6551c7e02a",
+    "f12208d12a447c56915139550de9b9342004260f76143ef009ec8d85e20903d5"
    ],
-   "size": 549
+   "size": 572,
+   "props": "d386fb2048ae4f8044aa5c391b50dfe696338a7dcc8e0f4c7ef48465983b1910"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/1. Nutrition/0. Nutrition Masterpage.md",
@@ -416,7 +465,8 @@
    "known": [
     "e9fdf13999f84c8fcc7a55f183837eca183060a508c81bf092300d23806c1d55"
    ],
-   "size": 268
+   "size": 268,
+   "props": "e71fd5fed36856bb2402a881959773a929395511d5f8d942bd230ed77aa96ca1"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/1. Nutrition/1. Culinary Database.md",
@@ -425,7 +475,8 @@
    "known": [
     "dc886711cbb1294f0c6930ba9c2a7b4eb611ed5b2380e2515c5e922ffa5d4618"
    ],
-   "size": 155
+   "size": 155,
+   "props": "e69c4d4b31e5072f3757f4af7b112a28f54c4ebed7174b81045459a4b599e83c"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/1. Nutrition/2. Meal Plan & Groceries.md",
@@ -434,7 +485,8 @@
    "known": [
     "a22d8eae9e06208709b40e083b7bcd6db43bc7b63e1040863c6c49c655a4878b"
    ],
-   "size": 1949
+   "size": 1949,
+   "props": "ce1f5aeef75dcd11c5d9adca2c7f0153c3d39ad3e6fed5fe1919dd765e1d769a"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/1. Nutrition/3. Health Protocols Tracker.md",
@@ -443,7 +495,8 @@
    "known": [
     "ccc15181e19a94c36bf965a97de7bf65b3a22b57899a9b10e89f887fe38a1920"
    ],
-   "size": 156
+   "size": 156,
+   "props": "ce1f5aeef75dcd11c5d9adca2c7f0153c3d39ad3e6fed5fe1919dd765e1d769a"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/1. Nutrition/4. Nutrition Analytics.md",
@@ -452,7 +505,8 @@
    "known": [
     "b2fc4b483bccb1b7605806e160902705d42990a25020785c507efdd232cbe916"
    ],
-   "size": 218
+   "size": 218,
+   "props": "8e9ab7153e121503a2448c836883cd3349a4e05383550140a196c92aebdf556d"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/2. Fitness/0. Fitness Masterpage.md",
@@ -461,7 +515,8 @@
    "known": [
     "9db73d6d53dcb0beabd88c669545075c59ac7c8d20698b5c6f82192acf50ba8a"
    ],
-   "size": 264
+   "size": 264,
+   "props": "ca67d92af162c90b2f8b9340b4698261d5503cc410d90ad97fe688b925f81ce0"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/2. Fitness/1. Training.md",
@@ -470,7 +525,8 @@
    "known": [
     "9fe8cfda8c672fe0b999a175be5556b25a8f5d942b76f003569cd0d2ee664027"
    ],
-   "size": 146
+   "size": 146,
+   "props": "60e0b32847715b4d6ebb6c32d4f16f13fb8a9ede32b396a0da67a818bade07d2"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
@@ -479,7 +535,8 @@
    "known": [
     "8f70bf7ac2f65149fc3d74605558bc3efecb6f97a24b260a5dddf5ac04aab6dc"
    ],
-   "size": 2349
+   "size": 2349,
+   "props": "60e0b32847715b4d6ebb6c32d4f16f13fb8a9ede32b396a0da67a818bade07d2"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/2. Fitness/3. Training log.md",
@@ -488,7 +545,8 @@
    "known": [
     "1f1743b029024cd66563cb53045ae115fec989a2f06a5db661fbba5fd21dfcbb"
    ],
-   "size": 146
+   "size": 146,
+   "props": "60e0b32847715b4d6ebb6c32d4f16f13fb8a9ede32b396a0da67a818bade07d2"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/2. Fitness/4. Progress.md",
@@ -497,7 +555,8 @@
    "known": [
     "06d5b763734417ea4b0c8ad6dd226604e1351641b0f2990da8d918a5d2e42b74"
    ],
-   "size": 165
+   "size": 165,
+   "props": "60e0b32847715b4d6ebb6c32d4f16f13fb8a9ede32b396a0da67a818bade07d2"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/3. Medical & Bio/0. Medical Masterpage.md",
@@ -506,7 +565,8 @@
    "known": [
     "c86690198fc845fc6b3130b069050ff1e0d9038691138d2a8bfdf77132e6d665"
    ],
-   "size": 272
+   "size": 272,
+   "props": "912f67b7e2791d496dc861e06508dc808f11b9934ebf5e6ae957205f22f0b872"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/3. Medical & Bio/1. Pharmacy and supplements.md",
@@ -515,7 +575,8 @@
    "known": [
     "3fbab6b507f9bdd58a86233a97d7268a0a7029195734132b4c88db1fa1d08db8"
    ],
-   "size": 169
+   "size": 169,
+   "props": "2340408cff7601dd6bff8497d79eb565db8eabbb4d4ec993a661dfa4e96d5039"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/3. Medical & Bio/Bloodwork/🩸 0. Bloodwork Masterpage.md",
@@ -524,7 +585,8 @@
    "known": [
     "d7c169c659ba551ec3b1527b930f6bbf81fe51fb8611fd1cc19be1a342e5da89"
    ],
-   "size": 3185
+   "size": 3185,
+   "props": "a94c67a7d723ace68fa9794b1ab706c6407cf79357158fd40dce164904e7d182"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/3. Medical & Bio/Injuries/🩹 0. Injuries Masterpage.md",
@@ -533,7 +595,8 @@
    "known": [
     "b30063e1ee25edab788588e1d40a6ae6552256e5a5274f23af17fcd05a41d962"
    ],
-   "size": 233
+   "size": 233,
+   "props": "810895913eb73cb472d6d4b115076cf7607cf4bf225a5836feb65ac117cb1cb0"
   },
   {
    "path": "03 - Areas/1. 🏋️ Health/3. Medical & Bio/Recovery Protocols/🦾 0. Recovery Protocols Masterpage.md",
@@ -542,7 +605,8 @@
    "known": [
     "870e2193fa94716ab1e8968fffaf864f54eace6659e1d069d0c611816f2152e7"
    ],
-   "size": 250
+   "size": 250,
+   "props": "f3df1092cbc5860675f907fd74d749ed10c5282df35e4fdc25c6616b8189f2ae"
   },
   {
    "path": "03 - Areas/2. 🤝 Relationships & Social/0. Relationships Masterpage.md",
@@ -551,7 +615,8 @@
    "known": [
     "cc864848e6fc5b8266f54910f78b9279ad8ae425f6347628b26bd1dd2c165d95"
    ],
-   "size": 365
+   "size": 365,
+   "props": "c72583b08c6119b66b8d313d622432eb074789692407105f73120c210d2cd584"
   },
   {
    "path": "03 - Areas/2. 🤝 Relationships & Social/1. Personal CRM.md",
@@ -560,7 +625,8 @@
    "known": [
     "93fd290fa3b9d69c96e8718f9da0b78fea54e6debff06c5c86b449301be75b77"
    ],
-   "size": 442
+   "size": 442,
+   "props": "bfde2d10184efdfdd668a9666e22371bbd283c0451572f22c1d7805230d3446c"
   },
   {
    "path": "03 - Areas/2. 🤝 Relationships & Social/2. Event Planner.md",
@@ -569,7 +635,8 @@
    "known": [
     "514483a13d4dd6b3ba28ac98554b14880aa48d0a7d7f8441c8ac8572b68a8974"
    ],
-   "size": 198
+   "size": 198,
+   "props": "6959b0a3e777c42690d710f9b9808df3941f2d3e945810c17702d839f3ab74b3"
   },
   {
    "path": "03 - Areas/2. 🤝 Relationships & Social/3. Events & Experiences.md",
@@ -578,7 +645,8 @@
    "known": [
     "bf6076aa06804e8bbdd384efcafeac30a45199600381a4eb319796523906ce8b"
    ],
-   "size": 237
+   "size": 237,
+   "props": "4658b21f72bd6d70b830c4861662c9af6aefd68085af683b6001d074eabd7187"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/0. Career Masterpage.md",
@@ -587,7 +655,8 @@
    "known": [
     "febae1fd01e85c2f44685ba353ce033b3ae13c5bcc1a0b24ec9d213850d43fd5"
    ],
-   "size": 472
+   "size": 472,
+   "props": "189d272d42093a469656a097ca2f94c17ce842672d717d24fc313d9cbe371f38"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/1. Work/0. Work Masterpage.md",
@@ -596,7 +665,8 @@
    "known": [
     "38558f907412b60fcb531d7a8484dfea8d0217042f32479fce7c721fc3624794"
    ],
-   "size": 271
+   "size": 271,
+   "props": "3c85c852b12fe58e119dd980bf78c61de4b058d63fbf72972f1fc348b094e9a1"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/1. Work/1. Client Operations.md",
@@ -605,7 +675,8 @@
    "known": [
     "1a6402db225eb2664dd40ccb7b805a5c07d64ed42375264eb394cb1a0cdf1cea"
    ],
-   "size": 461
+   "size": 461,
+   "props": "91e7784f796bc52a9e985955f3a48781ca6932ab86355977600345b87a2c7958"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/1. Work/2. Meetings & Calls.md",
@@ -614,7 +685,8 @@
    "known": [
     "bb1f3bf1e167b7040115d92e71c8195c3da1a23937d65f1a90074f09fe053d24"
    ],
-   "size": 209
+   "size": 209,
+   "props": "97fab9e9cfbebedc68a0814516dd666f516ab775d4fea98fda728ec1f1bcf44d"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/0. Content Masterpage.md",
@@ -623,7 +695,8 @@
    "known": [
     "b05cc1d7d27cdaa55454cd6d88ae04a80a2ea1a81eb0a9c7997a8cd0d76b3d62"
    ],
-   "size": 286
+   "size": 286,
+   "props": "3fcdfe3c9befb935bda8bc405ac09dda6948ed5862cb6135f5ee8a236817a3de"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/1. Content Strategy.md",
@@ -632,7 +705,8 @@
    "known": [
     "7ebf2bb3041cc586f841c4965bd40df0bf2b587866c43c477feaa11504ff3f89"
    ],
-   "size": 3315
+   "size": 3328,
+   "props": "a8e605575b12f05b38acc01e1a5c09789d73f9c848e370dc033865e91d5e4b24"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/2. Content Engine.md",
@@ -641,7 +715,8 @@
    "known": [
     "04766367aa35f81243b0fc9492a014b06ab3127dc5486fea49b30633061a91de"
    ],
-   "size": 217
+   "size": 217,
+   "props": "11545c0a25724b661ed73cc3860ff65c518035b3567bd7a6d67ba8322ef43479"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/3. Academics/0. Academics Masterpage.md",
@@ -650,7 +725,8 @@
    "known": [
     "1030ec7fba7402a55511a0ecbb1ddcfa1b6d66fceeee587cdbce2b9921cd2f9b"
    ],
-   "size": 281
+   "size": 281,
+   "props": "4b4059912f8d3df4264c1b2cfeb755a043ac8e9cc42a64eaf3f79ccc08c53668"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/3. Academics/1. Courses.md",
@@ -659,7 +735,8 @@
    "known": [
     "b758223fb051374ad3dede17372031e4ddbc9ff0d866391f4fb11d9b7a559c30"
    ],
-   "size": 283
+   "size": 301,
+   "props": "a1659a0a76f1bbd4ffa94c712ccde2fe8e9af2d566410be79c5ebd13ab009f9d"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/3. Academics/2. Timetable.md",
@@ -668,7 +745,8 @@
    "known": [
     "e5d6109b549d639b0843c2831665a40567138cba9c3b34f63ddb443c3dda291f"
    ],
-   "size": 489
+   "size": 489,
+   "props": "1e08785df131549a7af5b146fbc3c9d4ed7971fdda20dc3c96c178d9c94749a2"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/3. Academics/3. Deadlines.md",
@@ -677,7 +755,8 @@
    "known": [
     "4201e36e157d94fa645f947046bf4a8ee07e1edd241c7979cafca2b0f415998d"
    ],
-   "size": 215
+   "size": 215,
+   "props": "1e08785df131549a7af5b146fbc3c9d4ed7971fdda20dc3c96c178d9c94749a2"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/3. Academics/4. Spaced Repetition.md",
@@ -686,7 +765,8 @@
    "known": [
     "2e5f334355817d5426b6da63854d471e206d9ca22c039db0ef70cd17b79a728b"
    ],
-   "size": 222
+   "size": 222,
+   "props": "1e08785df131549a7af5b146fbc3c9d4ed7971fdda20dc3c96c178d9c94749a2"
   },
   {
    "path": "03 - Areas/3. 💼 Business & Career/3. Academics/5. Research & Citations.md",
@@ -695,16 +775,19 @@
    "known": [
     "fad54ae8648527442064a92860528cea750517721015256d61eadacb4a3402e7"
    ],
-   "size": 214
+   "size": 214,
+   "props": "1e08785df131549a7af5b146fbc3c9d4ed7971fdda20dc3c96c178d9c94749a2"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/0. Finances Masterpage.md",
    "policy": "merge-body",
-   "sha256": "752446eaa54fa24f7197b988addcb2ea1fb3ab97e1df347d5962f5c6d739c431",
+   "sha256": "5c6db580632105b03c774e83994ea02c1b2290e5e5d916906252af86fe64b5fb",
    "known": [
+    "5c6db580632105b03c774e83994ea02c1b2290e5e5d916906252af86fe64b5fb",
     "752446eaa54fa24f7197b988addcb2ea1fb3ab97e1df347d5962f5c6d739c431"
    ],
-   "size": 627
+   "size": 644,
+   "props": "0a19d55abccd154d79845e4305f23ad23cba56e0cbb6baa93799d46ac81ec624"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/1. Income/0. Income Masterpage.md",
@@ -713,7 +796,8 @@
    "known": [
     "0c0e560b8d019c549646ef42ec1ff34087e0268dd523d2fd80e9fabb595aa586"
    ],
-   "size": 266
+   "size": 266,
+   "props": "3c3bd8a7fab19c3c93750718ee5d1ff90067d9f330c658293327c284739c48e3"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/1. Income/1. Income Logger.md",
@@ -722,7 +806,8 @@
    "known": [
     "f75c5393a635589e50a7da9571c5deaf986742c0131f5e0e37f5870c9b524acc"
    ],
-   "size": 205
+   "size": 205,
+   "props": "ab5e522dba4bda286036352dfdbc5bde1b982c586a0e1d384d656d1b9a39ebee"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/1. Income/2. Invoices & Receivables.md",
@@ -731,7 +816,8 @@
    "known": [
     "e4d159b3e2b36a3ae8370a5dc4fdd454167234d41840e567c680b3b1dd9d28b3"
    ],
-   "size": 211
+   "size": 211,
+   "props": "ab5e522dba4bda286036352dfdbc5bde1b982c586a0e1d384d656d1b9a39ebee"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/2. Expenses/0. Expenses Masterpage.md",
@@ -740,7 +826,8 @@
    "known": [
     "eac32c87d33069272ca69a2f21d17ea82970f5a5178ddd5c53555441dc2bc22a"
    ],
-   "size": 285
+   "size": 285,
+   "props": "2cbc391c691323871fe292fb907a32fa3f163fe0bfdb812b392b402b67ae0557"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/2. Expenses/1. Expense Logger.md",
@@ -749,7 +836,8 @@
    "known": [
     "d027c5564163e4ad50a77c6289e99bc687c1d5d5427456e8625b7dba1f7c73c6"
    ],
-   "size": 208
+   "size": 208,
+   "props": "c23103cffeec7c39c91e11211455bc84741d60d53eaba1e3b445991724f37373"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/2. Expenses/2. Bills & Subscriptions.md",
@@ -758,7 +846,8 @@
    "known": [
     "1d89311745d69022f9bbdecda34158e5bfb399492fe476c64ebc2f96ac2c3ade"
    ],
-   "size": 248
+   "size": 248,
+   "props": "2734f1801c82688cf040329c3aa5d617286f452744527ef20043e6569d7e4392"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/2. Expenses/3. Budget Tracker.md",
@@ -767,16 +856,19 @@
    "known": [
     "cd17c07fda68d0606f1a68077050cae3600e4e7d538c62f726415527b9618c6b"
    ],
-   "size": 225
+   "size": 225,
+   "props": "1b0ff8bb873af73e6b88556d7ba164b0a266b61dcf0442a6b1fe7cd7596914bb"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/0. Wealth Management Masterpage.md",
    "policy": "merge-body",
-   "sha256": "d5d3eb748c528693ed7cd5b783879b96318021444d82cb3bdd36e895603de611",
+   "sha256": "12068beddf68f3fbaf5e614469ed390aa8df7b961923243d4a15e28b7cf46d66",
    "known": [
+    "12068beddf68f3fbaf5e614469ed390aa8df7b961923243d4a15e28b7cf46d66",
     "d5d3eb748c528693ed7cd5b783879b96318021444d82cb3bdd36e895603de611"
    ],
-   "size": 404
+   "size": 421,
+   "props": "2daf363d7862fb3c6c2dd961ccaf2ef3bd919cfbcc5434575d9be03083564656"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
@@ -785,7 +877,8 @@
    "known": [
     "e38037dea6d6043a2d3640c3809fbf0faac3906b7e83eeca85ad08e5210ff828"
    ],
-   "size": 713
+   "size": 713,
+   "props": "b3cc8c4f25a83bffc16461977d238d752bc1725545ee534ed6836c6793591cde"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/2. Transfer Logger.md",
@@ -794,34 +887,41 @@
    "known": [
     "64cc89bebf19f1a0537111563e879fe7d1659c4f880baa4b41a037bfe5bc5244"
    ],
-   "size": 218
+   "size": 218,
+   "props": "1d2baf9582ec149f1a1bc0d28b5043b5abdebd95406f44d144059ce6bb2fc6d5"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/3. Real Estate Protocol.md",
    "policy": "merge-body",
-   "sha256": "27f283764b6431d31fa552d52c4676f112d8bd219d7dce50fa40fb266abedd62",
+   "sha256": "7af64c7807a6d2a8de372f1f5d3109b64194ac4aed08781fb6999eb6d7f02669",
    "known": [
-    "27f283764b6431d31fa552d52c4676f112d8bd219d7dce50fa40fb266abedd62"
+    "27f283764b6431d31fa552d52c4676f112d8bd219d7dce50fa40fb266abedd62",
+    "7af64c7807a6d2a8de372f1f5d3109b64194ac4aed08781fb6999eb6d7f02669"
    ],
-   "size": 1501
+   "size": 1351,
+   "props": "8f92134d1378f0a5e6de76273111541f8e298dbde5e35d7e6cf4cc16c3989fe6"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/4. Stocks & Equities Protocol.md",
    "policy": "merge-body",
-   "sha256": "dd852486f867b41063c37eede5ea213acb2471b23269a5d1b6b384172aecc9d9",
+   "sha256": "863bc0728729c5da706e450c6adeae15aacd39ad73b11cac7f1defc66515c83a",
    "known": [
+    "863bc0728729c5da706e450c6adeae15aacd39ad73b11cac7f1defc66515c83a",
     "dd852486f867b41063c37eede5ea213acb2471b23269a5d1b6b384172aecc9d9"
    ],
-   "size": 1402
+   "size": 1252,
+   "props": "9d90dff01627b1df3b7d9934c8bff33ba6dbfbd8db880ff91dc83882e3b1c084"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/5. Crypto & Web3 Protocol.md",
    "policy": "merge-body",
-   "sha256": "13b3a28d2020b5a95bad5ec9fbdae6d75fd50ec1bcbb8ff911cdea56f4792634",
+   "sha256": "4d5060f93ac780ffff7266fc677ca1681f46a3ca033d5cc157c5444c6fea9269",
    "known": [
-    "13b3a28d2020b5a95bad5ec9fbdae6d75fd50ec1bcbb8ff911cdea56f4792634"
+    "13b3a28d2020b5a95bad5ec9fbdae6d75fd50ec1bcbb8ff911cdea56f4792634",
+    "4d5060f93ac780ffff7266fc677ca1681f46a3ca033d5cc157c5444c6fea9269"
    ],
-   "size": 1564
+   "size": 1414,
+   "props": "fc8eb8f1c4f72388237ffe87033e334ce6e0a57b696c64ce530bdf6b15d7d7f9"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/6. Finance Analytics.md",
@@ -830,7 +930,8 @@
    "known": [
     "ef8708fb5b5bda4f4fd4b1704956dfe271ea840dc3ffea83aeb0ae54f35c6648"
    ],
-   "size": 234
+   "size": 234,
+   "props": "993307ef4e01618d69fdc94a40f8700990dd2c2b672333ee1e71d01d2db83df9"
   },
   {
    "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/7. Finance Settings.md",
@@ -839,7 +940,8 @@
    "known": [
     "33548902db5bd24c4c783905f78c7f35b8d9cd11ee6ad555404cf86d753c7da0"
    ],
-   "size": 2091
+   "size": 2091,
+   "props": "50b1075873b385f0a104515fd394ff242d5d8fab254d04decf8cedb6e4ceb464"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/0. Home Masterpage.md",
@@ -848,7 +950,8 @@
    "known": [
     "50bf2c5feaa07a1940a53aaec1e979cbe78447585eb96731a31102397a7506ca"
    ],
-   "size": 499
+   "size": 499,
+   "props": "ecf8f4c9fa8564c395ab58d95a600b3544ba322b9b3ce1fd4fe7840c71b1a6b0"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/0. Household Admin Masterpage.md",
@@ -857,7 +960,8 @@
    "known": [
     "519f46921cc3a273aec03b976281dc242d9d0c53999e0a1bc02bb1c535ff3b99"
    ],
-   "size": 322
+   "size": 322,
+   "props": "a8aad99a449e9415a6595e45d1e506e9b6b069fe9e1d1e6aabe35d7019424bc2"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
@@ -866,7 +970,8 @@
    "known": [
     "0d957493a3096118d83ebb4d63777b044300f5007017ff2ce23dd7f104f9420d"
    ],
-   "size": 3025
+   "size": 3022,
+   "props": "d34420c806206fa0c21f8802839cc7c0259403203963e8c52cd26bba12b53228"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/2. Home Finance & TCO.md",
@@ -875,7 +980,8 @@
    "known": [
     "252b7bd881f5f56689de5b85de34d83bd029e4ec1d7bd530ec1888a7f6c02111"
    ],
-   "size": 188
+   "size": 188,
+   "props": "3d80724024babe37f1a905cdac5d7259fbace5327d407970f36fb000e45a9f7c"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/3. Spatial Overview.md",
@@ -884,7 +990,8 @@
    "known": [
     "a9683ed37ed4bfa0ce3868894a50b2d3eb48dc1ff9cf5de11c49f4af8c402dd0"
    ],
-   "size": 192
+   "size": 192,
+   "props": "f98a2a6132d1fee4c93836925609f6eeaabea512570aff279d0f64c733e806ac"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/2. Inventory/0. Inventory Masterpage.md",
@@ -893,7 +1000,8 @@
    "known": [
     "4cf0c3803971dc0cd2eb8d3a0a520c184b2210402de05cf5d527d73d2a50b077"
    ],
-   "size": 305
+   "size": 305,
+   "props": "43b3a3f3433daf404e66a81c4775f4f870316fce62002f58f1e0522ac136b13a"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/2. Inventory/1. Asset Directory.md",
@@ -902,7 +1010,8 @@
    "known": [
     "f28b658d3b6728fe5b116ffa3af98b4a0acdd638eaa00cc197007b3e4ab40a45"
    ],
-   "size": 183
+   "size": 183,
+   "props": "ecf405c0ffe2fd27ded32d8facd400d1504583cfbf1ff7d08c88bc1226db9e1f"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/2. Inventory/2. Consumables Hub.md",
@@ -911,7 +1020,8 @@
    "known": [
     "af7ee4ac956811a0910b314b895daa6f632965831c1505f79ef990c31eb52ef5"
    ],
-   "size": 193
+   "size": 193,
+   "props": "13156c54a3eec4a1e09f11e6802f8f5e0864b6d933674841208bd9270b9e27e4"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/2. Inventory/3. Consumables Restock List.md",
@@ -920,7 +1030,8 @@
    "known": [
     "67d6abf140c6a9b0052cfb28c85c3d0a703a2b68abf14b16952f80d3881ccb3f"
    ],
-   "size": 175
+   "size": 175,
+   "props": "1633358b05426b2b562a1dd7fc6c77ef9d4d4afb2145130c5666a204ea2519b5"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/0. Maintenance Masterpage.md",
@@ -929,7 +1040,8 @@
    "known": [
     "776e164060abec51e0fde4e21b969eb9b2be51294beb772b32bea30f8d6a0e73"
    ],
-   "size": 326
+   "size": 326,
+   "props": "f3fe02f0618b8d5cf631cee4cec79f0a61afd277a8363d1d79bd54f3eb4e2b9d"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/1. Chore Masterpage.md",
@@ -938,7 +1050,8 @@
    "known": [
     "2afef805ad8cb538920b885d32657f8c6cba85cd04b04d920fa9e9dd4338682e"
    ],
-   "size": 197
+   "size": 197,
+   "props": "6c8acfdda9c5a8a18e170cad64956194f0cd8b931b37f5e82a5aed992a403f75"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/2. Repair Hub.md",
@@ -947,7 +1060,8 @@
    "known": [
     "5ce42001840e69b1e702128447a3a8acf276e4e43daaa9b14befa02700d6fc1e"
    ],
-   "size": 180
+   "size": 180,
+   "props": "f0abfbf686e7eb6a65303e20bfadcc5edafcbeb0b355ca0054904623b4b54adf"
   },
   {
    "path": "03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/3. Home Improvements Hub.md",
@@ -956,7 +1070,8 @@
    "known": [
     "736133cc80df80ca595e10cb8b7dbd11bb2ec64c9ee1d3dd83b16c38c13dbde9"
    ],
-   "size": 192
+   "size": 192,
+   "props": "3b58d4e2c880c4066e5cf8813754a043d9e5c0c7b6453085139575c9e5b42f2a"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/0. Growth Masterpage.md",
@@ -965,7 +1080,8 @@
    "known": [
     "8b3aa2c95863bb5721a8b56c56f00ca3f529fdea4c7b2792b76d9cad00a7c17d"
    ],
-   "size": 520
+   "size": 520,
+   "props": "4ac57cdce08f4335f7e71addb618c027c526f722dd376d9791e0445c79437ed2"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/1. 🪐 The Intake/0. The Intake Masterpage.md",
@@ -974,7 +1090,8 @@
    "known": [
     "8d8520ce0af151d3e86e9313b2a6f3984f7bb6ce21785b96e3c5ebf214c0e94b"
    ],
-   "size": 333
+   "size": 333,
+   "props": "74bc138f93e73748dfca2be4e19dbb7a28f9c08c4eb8454925716edeb08a313e"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/1. 🪐 The Intake/1. 🧠 Knowledge Pipeline/0. Knowledge Pipeline.md",
@@ -983,7 +1100,8 @@
    "known": [
     "a23e1f0380d99b80986dccf46effd9a28f6feff93b3d355cedbf3e9ae6dd6c1e"
    ],
-   "size": 226
+   "size": 226,
+   "props": "3f67540ea3053c7f038a5a64832db176c386c3e6b34c65a0f0ef2d01150d274b"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/1. 🪐 The Intake/1. 🧠 Knowledge Pipeline/1. Latent Pipeline.md",
@@ -992,7 +1110,8 @@
    "known": [
     "480c64bc5466a8316f0160bf580cfd17b914dcf6444313cd3d2274d2e840286b"
    ],
-   "size": 210
+   "size": 210,
+   "props": "13e74ad43b10109969f027887884ac94eb8f59f6597de9de5ea2ba63c378897a"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/1. 🪐 The Intake/1. 🧠 Knowledge Pipeline/2. Resources Pipeline.md",
@@ -1001,16 +1120,19 @@
    "known": [
     "e1d09305643c856f3b9b6fd06f1f1954d74f248108dce8b60be05168ec0560e0"
    ],
-   "size": 213
+   "size": 213,
+   "props": "13e74ad43b10109969f027887884ac94eb8f59f6597de9de5ea2ba63c378897a"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/1. 🪐 The Intake/1. 🧠 Knowledge Pipeline/3. Literature Pipeline.md",
    "policy": "merge-body",
-   "sha256": "f08a9b26c319f448a2016d0ecc194862f79d34391436f6dd5d07356ea977985f",
+   "sha256": "139752f9245c80be760e81040fb1a5507b654645f2caeaf81d12c101038f8cad",
    "known": [
+    "139752f9245c80be760e81040fb1a5507b654645f2caeaf81d12c101038f8cad",
     "f08a9b26c319f448a2016d0ecc194862f79d34391436f6dd5d07356ea977985f"
    ],
-   "size": 215
+   "size": 214,
+   "props": "13e74ad43b10109969f027887884ac94eb8f59f6597de9de5ea2ba63c378897a"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/1. 🪐 The Intake/1. 🧠 Knowledge Pipeline/4. Permanent Pipeline.md",
@@ -1019,7 +1141,8 @@
    "known": [
     "f26f25ac399940e2bd6b9ba68ed678521c9382572fdccd2dcf14953745f4ec00"
    ],
-   "size": 213
+   "size": 213,
+   "props": "13e74ad43b10109969f027887884ac94eb8f59f6597de9de5ea2ba63c378897a"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/1. 🪐 The Intake/1. 🧠 Knowledge Pipeline/5. MOCs Pipeline.md",
@@ -1028,7 +1151,8 @@
    "known": [
     "2c95d633ddbb8b90133533cab7d7f294ce0d17e0dca3994d337b349c9213ace2"
    ],
-   "size": 209
+   "size": 209,
+   "props": "13e74ad43b10109969f027887884ac94eb8f59f6597de9de5ea2ba63c378897a"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/1. 🪐 The Intake/2. 🔭 Active Explorations/🔭 0. Explorations Masterpage.md",
@@ -1037,7 +1161,8 @@
    "known": [
     "44a2f91ef9ff3e34dfa927ee3de0daad23d60a9cde0baada2556b5170ca3c5f3"
    ],
-   "size": 296
+   "size": 296,
+   "props": "73ea9714efe504bc9a0db9f6e1e91df301e92180f93e86455a8c997711ea7446"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/2. 🧪 Protocol Lab/🧪 0. Protocol Lab Masterpage.md",
@@ -1046,7 +1171,8 @@
    "known": [
     "cb1a26a947a1baf8fe8237dee5ef733cd265186927761a2ad0ef866c278f216b"
    ],
-   "size": 293
+   "size": 293,
+   "props": "03e61cee7906672dbada13f7225fb88d85d202b01c3b563a5231b35566ffc435"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/3. 🛠️ Capability Pipeline/0. Capability Pipeline Masterpage.md",
@@ -1055,7 +1181,8 @@
    "known": [
     "9e226c0463badf62e1cb522fc55b282c3fe7cda8d9b47046d8791accf88a3142"
    ],
-   "size": 309
+   "size": 309,
+   "props": "fee41890e31b329696c46a6f81397407f9f8efd301ac149af1f5697c60b5f2ad"
   },
   {
    "path": "03 - Areas/6. 📈 Personal Growth/3. 🛠️ Capability Pipeline/0. Skill Tree.md",
@@ -1064,7 +1191,8 @@
    "known": [
     "fff9e749c60e18a469c842e31f6810054f9ffc665c74d2fc8eddea50eb7bd801"
    ],
-   "size": 248
+   "size": 248,
+   "props": "b6fa02b9f6a2b03b13b28fde8611366ba17ffb3f6d97954785dfb0444b2dc7ee"
   },
   {
    "path": "03 - Areas/7. 🎨 Recreation/0. Recreation Masterpage.md",
@@ -1073,7 +1201,8 @@
    "known": [
     "36f9690c31411005e5b71e40e80309ce754013842f9319b8b082c8e54aeb9269"
    ],
-   "size": 534
+   "size": 534,
+   "props": "3e0f02089dda1abeb7d249b529ae145ee87aef006a1352cdfd063d1d521a3afb"
   },
   {
    "path": "03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/0. Hobbies Masterpage.md",
@@ -1082,7 +1211,8 @@
    "known": [
     "b34e6126ddc45d63b38b3e1a6071291b24127626c255c9e138574cb1bdfa7f00"
    ],
-   "size": 250
+   "size": 250,
+   "props": "800d41a350eeb248269e5a1fa1a6426fe4cc226cec147dfa827ead15dc2cc141"
   },
   {
    "path": "03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/1. Hobbies Manager.md",
@@ -1091,7 +1221,8 @@
    "known": [
     "b4eac4aa42170cdff96e4b00a84f23f3d78747f230d203bb4812e5ec60db3652"
    ],
-   "size": 201
+   "size": 201,
+   "props": "f4980bc5408ccaedc0ff39d2c9d68f36f9c5911d2671fe83149473bb8861006b"
   },
   {
    "path": "03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/2. Hobbies Gear Manager.md",
@@ -1100,7 +1231,8 @@
    "known": [
     "39a18eb398e9e5d707efeff89676a8074c4df3bc300de48729ceb02a24538e99"
    ],
-   "size": 175
+   "size": 175,
+   "props": "92a2231b424cad352b46e60de577204805f86c25518e251657c5540c14fa1304"
   },
   {
    "path": "03 - Areas/7. 🎨 Recreation/2. ⚡ Energy Management/0. Energy Management Masterpage.md",
@@ -1109,7 +1241,8 @@
    "known": [
     "1c281cdc8711f104537079c39e1f840d3211c233a7b43175f0305400f1f55f05"
    ],
-   "size": 269
+   "size": 269,
+   "props": "707ec58db1fb24a511701015791e85cf7c16925a4ee400128cc79e6803291544"
   },
   {
    "path": "03 - Areas/7. 🎨 Recreation/2. ⚡ Energy Management/1. The Anti-Boredom Engine.md",
@@ -1118,7 +1251,8 @@
    "known": [
     "199ba7eeaa3fe347700ae13c239ec3c774aaef42b7cf7a7edf11bf055658b770"
    ],
-   "size": 218
+   "size": 218,
+   "props": "0f8cc59f8c10920b9241a65e0d6f34d2c9072f0339ce034b796699f1267963e7"
   },
   {
    "path": "03 - Areas/7. 🎨 Recreation/2. ⚡ Energy Management/2. Recovery Kanban.md",
@@ -1127,7 +1261,8 @@
    "known": [
     "7be3246e99078e00b06e8c85ef612dd3ad7ecdd56d8ec0964bb062c2aa6acb52"
    ],
-   "size": 207
+   "size": 207,
+   "props": "34433677c79e9289c9728fb4eed0ec246cddeeb9480735e77a5886de8b8b3bd4"
   },
   {
    "path": "03 - Areas/7. 🎨 Recreation/3. 📍 Experiences & Social/0. Experiences Masterpage.md",
@@ -1136,7 +1271,8 @@
    "known": [
     "a428f15e278469b40cb2665168e6b55bbae03b389f06e06d142f180fbde711d2"
    ],
-   "size": 282
+   "size": 282,
+   "props": "cb62d785f3b15547414d47a3660fc27456806ca9b8f924d867175189cae88e2d"
   },
   {
    "path": "03 - Areas/7. 🎨 Recreation/3. 📍 Experiences & Social/1. Local Places.md",
@@ -1145,7 +1281,8 @@
    "known": [
     "ff81a0fe80dad8074da3c4877ba5dcca17c27057ccc376654914f353718f7866"
    ],
-   "size": 212
+   "size": 212,
+   "props": "bb306e9dca6d74979562398bc0306873ca75b3513073dc95f47509c537751ccc"
   },
   {
    "path": "03 - Areas/7. 🎨 Recreation/3. 📍 Experiences & Social/2. Recreational Events.md",
@@ -1154,7 +1291,8 @@
    "known": [
     "921f6473dc9573099cdc56a617c93fb1d8cba38ff51e95658a3afdc811b206ab"
    ],
-   "size": 212
+   "size": 212,
+   "props": "240a96e1cf04228cfe84d93a5e31d22b89960773b757155cb5ba0b1fb8e2d798"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/0. Spirituality Masterpage.md",
@@ -1163,7 +1301,8 @@
    "known": [
     "bfdfd0576bd009cfd3c079f3035bc373fd93255c2d46ee2f5866d418452fc912"
    ],
-   "size": 518
+   "size": 518,
+   "props": "1fb967c05d2d61f8dd62e067b8d995907c6c2b4dbc12d510bad8853b5dfe3b3a"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/1. 🧠 Mental Health & Mindfulness/0. Mindfulness Masterpage.md",
@@ -1172,7 +1311,8 @@
    "known": [
     "d21a99d696173a353b53cd61f3ee3a5ac142bf8b2af4d1c0a6f382ca66868c84"
    ],
-   "size": 314
+   "size": 314,
+   "props": "cb8d0ae125d5f135ac84fc24b913f35fb347b6a88cabf4e83a9a6ed95f1c223b"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/1. 🧠 Mental Health & Mindfulness/1. Meditation Tracker.md",
@@ -1181,7 +1321,8 @@
    "known": [
     "9f1fd9ee3fe90fcd9eefd7e73a7ac4dfa2403ae31aaaa9a8094017430303c900"
    ],
-   "size": 213
+   "size": 213,
+   "props": "3ed8305753d7a48ff07c2c8b7965cf3046ce0d2c009e040b3afd2f3c6ae160ba"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/1. 🧠 Mental Health & Mindfulness/2. Cognitive Processing.md",
@@ -1190,7 +1331,8 @@
    "known": [
     "41d5b483a1f69707a5a9b20aabc2880de8958034145d74219bc41c6f33700c42"
    ],
-   "size": 215
+   "size": 215,
+   "props": "3ed8305753d7a48ff07c2c8b7965cf3046ce0d2c009e040b3afd2f3c6ae160ba"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/1. 🧠 Mental Health & Mindfulness/3. Meditation Protocols Manager.md",
@@ -1199,7 +1341,8 @@
    "known": [
     "f323cb39a5ff49f3a4449416c457ce2a4dbf4f4988127c4ecbbe2f4f7854c96c"
    ],
-   "size": 215
+   "size": 215,
+   "props": "3ed8305753d7a48ff07c2c8b7965cf3046ce0d2c009e040b3afd2f3c6ae160ba"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/2. 📜 Philosophy & Faith/0. Philosophy & Faith Masterpage.md",
@@ -1208,7 +1351,8 @@
    "known": [
     "d8a15c87a53d0ec6eea07f344390384db9347157a6331ee33c64a3e373e6781c"
    ],
-   "size": 282
+   "size": 282,
+   "props": "a608e0ec134792660910272b044c4e5a7ac7c915112b4f82da0ae03079f69272"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/2. 📜 Philosophy & Faith/1. The Existential Framework.md",
@@ -1217,7 +1361,8 @@
    "known": [
     "5cfc02a5e6acba35859698ff79776677dd6875a6a62283ee328b8dd32819f7c7"
    ],
-   "size": 195
+   "size": 195,
+   "props": "1eef044121b8a5473258ecd1d23dc9e31eb616334ac63a3eaa618bcef75340f8"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/3. 🤲 Service & Altruism/0. Service & Altruism Masterpage.md",
@@ -1226,7 +1371,8 @@
    "known": [
     "0e1469195c7cdad4afe303eb29837ccffcb6ff17e188f84e0e9051ff193e2765"
    ],
-   "size": 279
+   "size": 279,
+   "props": "84034cc477a81c9f9befcf2372ae9043db9ba2ff779178ad1ae01a73ef2828b8"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/3. 🤲 Service & Altruism/1. Impact Events/0. Impact Events Masterpage.md",
@@ -1235,7 +1381,8 @@
    "known": [
     "4c79a4f712eff55395c2c405897e76f58fae0a77b349ca6fa40039918f6318e1"
    ],
-   "size": 341
+   "size": 341,
+   "props": "c6e4569e9681bbe6c658617b924498579b8a55d60dbb2b97c8cf8c9276c029c9"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/3. 🤲 Service & Altruism/2. Giving Portfolio/0. Giving Portfolio.md",
@@ -1244,7 +1391,8 @@
    "known": [
     "bfb1139b7960004343793abed31692921e5c3db8a75730d97f84b96dc3267cce"
    ],
-   "size": 231
+   "size": 231,
+   "props": "0dcc278e468815b78b26b820137a822657a7d1c47fb89b26ac00e1c42f893862"
   },
   {
    "path": "03 - Areas/8. 🧘 Spirituality & Meaning/3. 🤲 Service & Altruism/3. Mentorship Hub/0. Mentorship Hub.md",
@@ -1253,7 +1401,8 @@
    "known": [
     "44297dba307465b703627d00d34190378d37f5d8edb2ba2667c9e245259adbe5"
    ],
-   "size": 235
+   "size": 235,
+   "props": "0dcc278e468815b78b26b820137a822657a7d1c47fb89b26ac00e1c42f893862"
   },
   {
    "path": "04 - Resources/0. Resources Masterpage.md",
@@ -1262,7 +1411,8 @@
    "known": [
     "90e4d839069046c8a8593317af5c747eb254668cec7d825cb626b7d04d8faf8f"
    ],
-   "size": 252
+   "size": 252,
+   "props": "d790283807226083f14d3c128fc86232d86bc81ea321506b8e821ea774e2ce8b"
   },
   {
    "path": "04 - Resources/1. 🛠️ Tools & Assets/00. 🛠️ Tools & Assets Masterpage.md",
@@ -1271,7 +1421,8 @@
    "known": [
     "9c5979661c84362ac3bcf402c98e108546362d258cd13c05a90489ca4ecd1219"
    ],
-   "size": 426
+   "size": 426,
+   "props": "29aa52cc063bb1c93e36e9ff02e745d2c596572b9b7d89021cb81ef59eea8944"
   },
   {
    "path": "04 - Resources/1. 🛠️ Tools & Assets/1. ⚙️ Software & Apps/00. ⚙️ Software & Apps Masterpage.md",
@@ -1280,7 +1431,8 @@
    "known": [
     "99f450ff5ecc778e74af3f5c344e9d327d659177f25d2560060d68b352315e62"
    ],
-   "size": 969
+   "size": 969,
+   "props": "ca6fc03d2fc707f06fd087e61727f1b5b757e3cf9bf04f338f1a85aa7f52ed6c"
   },
   {
    "path": "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/00. 💻 Code Repositories Masterpage.md",
@@ -1289,7 +1441,8 @@
    "known": [
     "99f450ff5ecc778e74af3f5c344e9d327d659177f25d2560060d68b352315e62"
    ],
-   "size": 1130
+   "size": 1130,
+   "props": "c1d1ebc29ad252734ce2b39eee1f6a74a9f13881f50938213622b7dfe775992e"
   },
   {
    "path": "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/00. 🎨 Design & Media Assets Masterpage.md",
@@ -1298,7 +1451,8 @@
    "known": [
     "99f450ff5ecc778e74af3f5c344e9d327d659177f25d2560060d68b352315e62"
    ],
-   "size": 1203
+   "size": 1203,
+   "props": "b7135fb7b1c9b76f565d29b2f90e321d05da962ef4a4cd415cf3d753e0c7e7dd"
   },
   {
    "path": "04 - Resources/1. 🛠️ Tools & Assets/4. 🤖 AI Prompts & Models/00. 🤖 AI Prompts & Models Masterpage.md",
@@ -1307,7 +1461,8 @@
    "known": [
     "99f450ff5ecc778e74af3f5c344e9d327d659177f25d2560060d68b352315e62"
    ],
-   "size": 1002
+   "size": 1002,
+   "props": "81a23e66739909639f08d02cb789b9b3a0c5ec3a91f0ea71006230eaf5ecdcee"
   },
   {
    "path": "04 - Resources/2. 🗄️ Reference Library/00. Reference Masterpage.md",
@@ -1316,7 +1471,8 @@
    "known": [
     "15658fac750a7c7e5e038c84838b5e452458cfe5e3bd539c648fa93ccb1c4760"
    ],
-   "size": 439
+   "size": 439,
+   "props": "54f5ecbb34ae6324755bdd72ef3e27088902f0a4f22d5d8bfe44af58eec08f0c"
   },
   {
    "path": "04 - Resources/2. 🗄️ Reference Library/1. 🏡 Home & Devices/00. 🏡 Home & Devices Masterpage.md",
@@ -1325,7 +1481,8 @@
    "known": [
     "469a1332b22163e7670ef8ba857b59b8f8fe0528452b70bbc9e629342cab1da7"
    ],
-   "size": 1021
+   "size": 1021,
+   "props": "36745c7aee4f875e5a98a93c25eaf3364bacad9ad751b190099449da4be297ff"
   },
   {
    "path": "04 - Resources/2. 🗄️ Reference Library/2. 💰 Money & Papers/00. 💰 Money & Papers Masterpage.md",
@@ -1334,7 +1491,8 @@
    "known": [
     "469a1332b22163e7670ef8ba857b59b8f8fe0528452b70bbc9e629342cab1da7"
    ],
-   "size": 819
+   "size": 819,
+   "props": "af2fe345a5aba8a638eb4040e362b3c9ec855165743b854ca1969c2c1e886318"
   },
   {
    "path": "04 - Resources/2. 🗄️ Reference Library/3. 💼 Work & Study/00. 💼 Work & Study Masterpage.md",
@@ -1343,7 +1501,8 @@
    "known": [
     "469a1332b22163e7670ef8ba857b59b8f8fe0528452b70bbc9e629342cab1da7"
    ],
-   "size": 1055
+   "size": 1055,
+   "props": "4c5e71adf82a3e8c76bedbbf28f744c4f5848adbe2bcd204298525f7990039db"
   },
   {
    "path": "04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/00. 🌿 Health & Body Masterpage.md",
@@ -1352,7 +1511,8 @@
    "known": [
     "469a1332b22163e7670ef8ba857b59b8f8fe0528452b70bbc9e629342cab1da7"
    ],
-   "size": 1809
+   "size": 1809,
+   "props": "3b01819a69d72db371b1907dd6a4f0f41a92741e2c23de78b679130d21745e01"
   },
   {
    "path": "04 - Resources/2. 🗄️ Reference Library/5. 🎨 Recreation/00. 🎨 Recreation Masterpage.md",
@@ -1361,7 +1521,8 @@
    "known": [
     "469a1332b22163e7670ef8ba857b59b8f8fe0528452b70bbc9e629342cab1da7"
    ],
-   "size": 808
+   "size": 808,
+   "props": "8233568cf1a4703c8462c00cca6fd77ede8f53086ff8df7cf6bd0756371a297a"
   },
   {
    "path": "04 - Resources/3. 🌐 Entities/00. 🌐 Entities Masterpage.md",
@@ -1370,7 +1531,8 @@
    "known": [
     "948c8da7f8d73e0c6f45d58ff254929617469dc89622f452c1a8da27b03dce26"
    ],
-   "size": 288
+   "size": 288,
+   "props": "f622b9d4fc5096bdb53ab08043cfcf1e2f4cf043e2b276525d19bc748af9de16"
   },
   {
    "path": "04 - Resources/3. 🌐 Entities/1. 👥 People/00. People Masterpage.md",
@@ -1379,7 +1541,8 @@
    "known": [
     "0fce333c1a5c7d3fe04e8df1bfb738029d85a91afcc9ff08bae2e21c408cc187"
    ],
-   "size": 250
+   "size": 250,
+   "props": "4dbdfddf3ff875a59b5d8fa174d2543064583b42d65eea1341524edeb931c7db"
   },
   {
    "path": "04 - Resources/3. 🌐 Entities/1. 👥 People/🏛️ Figures/🏛️ 0. Figures Database.md",
@@ -1388,7 +1551,8 @@
    "known": [
     "83afc24180262c49e72ce8faead185fd8a6ec00e62d102de933a445c1fec65e3"
    ],
-   "size": 221
+   "size": 221,
+   "props": "2ac1f00754ad06e5ace8ead4989a0e06786cbccb58a8115a01c2bb581b2921df"
   },
   {
    "path": "04 - Resources/3. 🌐 Entities/2. 🏢 Companies & Organizations/🏢 0. Companies & Brands Masterpage.md",
@@ -1397,7 +1561,8 @@
    "known": [
     "962ae2a4e4d33884fbbdd99e657afc2f621d124c292ad90a8c420ab0606e028e"
    ],
-   "size": 433
+   "size": 433,
+   "props": "a0cd25d9c82e414e8165fa4eeee94f9bad61d31b4d92c6d8b3aff5b4ba03c928"
   },
   {
    "path": "04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/00. Geographies Masterpage.md",
@@ -1406,7 +1571,8 @@
    "known": [
     "4a8aa5d1260fe9e8104d4989f1d18e9e66f052984450fb5969f097a537fb8bc1"
    ],
-   "size": 271
+   "size": 271,
+   "props": "acb0342870b0c4308816391c6c0536ae714a67625dcab9078ba1c31ce57e8bfd"
   },
   {
    "path": "04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/0. Regions & Cities Masterpage.md",
@@ -1415,7 +1581,8 @@
    "known": [
     "1919215531525967fe9a0163dd9dcecef40cb12df5135e2f099540fcf1b58dd7"
    ],
-   "size": 301
+   "size": 301,
+   "props": "949935765808f43b46295a454d926271b53d193a6b1eeb473c656f5b4807ecdc"
   },
   {
    "path": "04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/0. Establishments Masterpage.md",
@@ -1424,7 +1591,8 @@
    "known": [
     "91f939aeda0583270b6ee1ed90ac30b54574931465997c8832e016d2aee88ced"
    ],
-   "size": 315
+   "size": 315,
+   "props": "a2aa69f86565c97ed833e0398545a77b7c8f3924ad76d9b545e30720dfe3ac02"
   },
   {
    "path": "04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/1. Restaurants/0. Restaurants Masterpage.md",
@@ -1433,7 +1601,8 @@
    "known": [
     "bad2b8dfbab5717627bb4a7d7af2027269685ccb7c6f84006263d9970ead999b"
    ],
-   "size": 358
+   "size": 358,
+   "props": "f07adb184d7c7bdd1c840fbb9f3b98a7fa74c18dd8df3b5159b9fc139203e32c"
   },
   {
    "path": "04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/0. Travel Masterpage.md",
@@ -1442,7 +1611,8 @@
    "known": [
     "704412cd037ec797773aee8cb3b66f78d0eb851670754fa5e5f7f4e8de229a57"
    ],
-   "size": 302
+   "size": 302,
+   "props": "7e9e65fc380766de0b0f3aa4ee65392f7c31e574affe4212f006040191b3f4e7"
   },
   {
    "path": "04 - Resources/4. 🧠 Micro-Knowledge/00. 🧠 Micro-Knowledge Masterpage.md",
@@ -1451,7 +1621,8 @@
    "known": [
     "aea9332ce195e16515be02b6f2bcc1e2c0690ad41b6ef4ef28df86a532102fa8"
    ],
-   "size": 316
+   "size": 316,
+   "props": "39b061757d5a8b6460ea121fca1b39c5f10d49a65a6cd3cf0ba1d2da849506ae"
   },
   {
    "path": "04 - Resources/4. 🧠 Micro-Knowledge/1. 💬 Quotes/💬 0. Quotes Masterpage.md",
@@ -1460,7 +1631,8 @@
    "known": [
     "ef13a94f50116d9870912b560d5cc247150b6b8a99facc52cb891fd456c724f9"
    ],
-   "size": 408
+   "size": 408,
+   "props": "a1ac10f42254e3fab7903779b33555143979f93e982583adb4370807e6652627"
   },
   {
    "path": "04 - Resources/4. 🧠 Micro-Knowledge/2. 💡 Facts & Trivia/💡 0. Trivia Masterpage.md",
@@ -1469,7 +1641,8 @@
    "known": [
     "1a423421212d68b113bde7246bdc0e82711fda71eb2ec1de36723e66a051bd98"
    ],
-   "size": 422
+   "size": 422,
+   "props": "4f1b5565b10e508ab3d617f5bd34841bd7f277fc8410c9e9a9193c8951068b91"
   },
   {
    "path": "04 - Resources/4. 🧠 Micro-Knowledge/3. 🔤 Definitions & Etymology/🔤 0. Etymology Masterpage.md",
@@ -1478,7 +1651,8 @@
    "known": [
     "ae8bf24f648b6fff0d977c977a9af2b2e66740322b9782c2242c8f3a64e77df1"
    ],
-   "size": 446
+   "size": 446,
+   "props": "ea98bc9e679d8fa15c5ec84385cb25de736852db4cc2f29401d23037e61e07c9"
   },
   {
    "path": "04 - Resources/4. 🧠 Micro-Knowledge/4. 📐 Formulas & Equations/📐 0. Formulas Masterpage.md",
@@ -1487,7 +1661,8 @@
    "known": [
     "25dea48c9b58b429193df57db2031d1cc0bb87f75594aaa6e5965ee4cf23a714"
    ],
-   "size": 438
+   "size": 438,
+   "props": "82f3c8c7e0035c122571540e75921eed510b13cd1e89c6c325429effb56eb87a"
   },
   {
    "path": "04 - Resources/4. 🧠 Micro-Knowledge/5. 🧩 Concepts/🧩 0. Concepts Masterpage.md",
@@ -1496,7 +1671,8 @@
    "known": [
     "a61d9a539d69fb474cb099186f32d9a24cb363f2cdc36b92ab5a7e43419e13a6"
    ],
-   "size": 415
+   "size": 415,
+   "props": "0f30f2623469a88454374973dbddb6980aa3dea3bedc39cc081a2db64a2dde79"
   },
   {
    "path": "04 - Resources/4. 🧠 Micro-Knowledge/6. 🧭 Frameworks & Methodologies/🧭 0. Frameworks Masterpage.md",
@@ -1505,7 +1681,8 @@
    "known": [
     "dd9e15442fde6ad304913bdc6d2f14131b25acf0361fd5d9b2a30965bc4e84a7"
    ],
-   "size": 389
+   "size": 389,
+   "props": "0aaccbfd6794f8e846ad273c52f471d0b15dbb2f213d545c6c57403417c488c6"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/00. 📚 Sources Masterpage.md",
@@ -1514,7 +1691,8 @@
    "known": [
     "951581a1ac26881cb01444c04199d11009a8f1c35ebcb82c0c5f8def3de16c1b"
    ],
-   "size": 254
+   "size": 254,
+   "props": "97169bfc18e752edc7c2e8d05cd4526890f6e323ca7a7be4865beef3226886db"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/🎵 0. Ambient Player.md",
@@ -1523,7 +1701,8 @@
    "known": [
     "60764d5fa9b2a8d58fa8cf8a00254bb3150da33c2fb63084361d8ca050d94456"
    ],
-   "size": 253
+   "size": 277,
+   "props": "504a228cec3932068c0b932a417ac3f8affec553eaeb21e1c9f4c1bd295836f4"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/🎵 0. Music & Audio Masterpage.md",
@@ -1532,7 +1711,8 @@
    "known": [
     "3a1532f044e633953f3daf59b69000f12be0e8aae4112de33457a76d9ecbd847"
    ],
-   "size": 2222
+   "size": 2222,
+   "props": "d6fd160fa0b6f5492016bcbb15fa31f7a4a88fcf7d16f90d020fbbfb18173159"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/00. Research & Studies Masterpage.md",
@@ -1541,7 +1721,8 @@
    "known": [
     "4ad5504402e9b0f06f00674bafb140a38466dee9486e2a187bd8014c644c8c5b"
    ],
-   "size": 399
+   "size": 399,
+   "props": "513fec6f08e1ecf645f5ec7797c295317adafbfb42a3ea047506f2de78b77f84"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/🍿 0. Movies & Shows Masterpage.md",
@@ -1550,7 +1731,8 @@
    "known": [
     "1bdb62eec66fc70b147c5049ba70752ba3552681e7ee02f953e9cf6013a40c0e"
    ],
-   "size": 384
+   "size": 384,
+   "props": "663d1763aa83dd499d38129446b299860cc5c4e69b6a645da76cdd395cfcae29"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/3. 📱 Short Form/📱 0. Short Form Masterpage.md",
@@ -1559,7 +1741,8 @@
    "known": [
     "53e2a1a3cb857a6e73b55510540fa8aeb2545d24569c609055d9d1e755a8d028"
    ],
-   "size": 384
+   "size": 384,
+   "props": "4371f773149dc21e60cc4c6e979011b5761e89955a4225757684f69f318c6499"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/🗞️ 0. News Masterpage.md",
@@ -1568,7 +1751,8 @@
    "known": [
     "c62778fa12b9e1ac37223128fd7226beacf74ff3a517d1c781bfd784cd77f2e0"
    ],
-   "size": 398
+   "size": 398,
+   "props": "dde3c3a5fce21587b5ae4ea3839af4bbaef091f8c3a664d847396db93be45120"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/5. 🎬 Videos/🎬 0. Videos Masterpage.md",
@@ -1577,7 +1761,8 @@
    "known": [
     "892a6633ea2b49077ff92d7722e133fe01d95fe417987f4be13d1abee5273a87"
    ],
-   "size": 2452
+   "size": 2452,
+   "props": "5f7cb487e6ce649245e6258ce8cf86bf33bf00526ec5eb8604c0bc8eac3f222e"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/🎙️ 0. Podcasts Masterpage.md",
@@ -1586,7 +1771,8 @@
    "known": [
     "83bd8c0efe2f0fbb29fa53f4f2b094dba40452e368fbb8e60c103131392f0f64"
    ],
-   "size": 1141
+   "size": 1141,
+   "props": "90ba53f3e8b4553ec4557164d5cfccb4a37420777562573465b3d3843bc03216"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/7. 📰 Articles/📰 0. Articles Masterpage.md",
@@ -1595,7 +1781,8 @@
    "known": [
     "deadd12cb093e26a6c209b65f929b73513e4d34ce054845373197d9040988935"
    ],
-   "size": 385
+   "size": 385,
+   "props": "298d0e3a5b74f90f658f71fd1e55861a2a2516fa1e4fe716228cc35130de42c6"
   },
   {
    "path": "04 - Resources/5. 📚 Sources/8. 📚 Books/📕 0. Books Masterpage.md",
@@ -1604,7 +1791,8 @@
    "known": [
     "a93fff08f714c20d94dec6a2f97d5d04d5f2e3e4539ef04450e9f79c06772641"
    ],
-   "size": 577
+   "size": 577,
+   "props": "1af3abe2deb0828b6c510bf9aa12b54d0a1ef43894ccc6180d862971389a441b"
   },
   {
    "path": "05 - Literature/📖 0. Literature Masterpage.md",
@@ -1613,7 +1801,8 @@
    "known": [
     "36fe67af8585e71445c24c64928bd1a00db2bdac4fa8e8ec80250d6e77723dad"
    ],
-   "size": 325
+   "size": 325,
+   "props": "35c1bbc84cd2ebb74abb11265c48f15df0c7647d75ce27afc2553cbcf375d6cd"
   },
   {
    "path": "06 - Permanent/💎 0. Permanent Masterpage.md",
@@ -1622,7 +1811,8 @@
    "known": [
     "5ccfbf6b5ed08737d846a3a91f93aa6600d831005161c425d31da8c060174a15"
    ],
-   "size": 756
+   "size": 756,
+   "props": "2a6d9ce46aa22f1a9675093dfe7203284f6e9c6a55e02a5d5efad4ba9a1ff054"
   },
   {
    "path": "07 - Journal/00. Journal Masterpage.md",
@@ -1631,7 +1821,8 @@
    "known": [
     "b0a12afdebb8814155225c162960e8fd4158749f74c9868d0ff50303989d2754"
    ],
-   "size": 219
+   "size": 219,
+   "props": "4332696c0516dde63710d7ddfdc5d6450991c93f1fcdcbb47ac5316f6bc31fcc"
   },
   {
    "path": "08 - Archive/0. Archive Masterpage.md",
@@ -1640,7 +1831,51 @@
    "known": [
     "c118d51959824321ed0a562454a136153efa1309a94beb60d8694707691315ae"
    ],
-   "size": 208
+   "size": 208,
+   "props": "751506ad4562ab4add853dee2991ac5f1af17be729ddb5910c30eb1ef3a107f9"
+  },
+  {
+   "path": "1. 👋 Welcome to The Sylvics Vault.md",
+   "policy": "replace",
+   "sha256": "9487b84853fb2de217b079785724e32f4def308a826054ec27d479093228fdfe",
+   "known": [
+    "9487b84853fb2de217b079785724e32f4def308a826054ec27d479093228fdfe",
+    "9786e7b8f980a00cb17ddef4079b81fdcea40a983c22e46f31cebfafb1cc9354",
+    "ed0e3fe61cff4ce29707b2f28fbbe85f315419de5dd7cf3d8526d67dd91da6c5"
+   ],
+   "size": 3746
+  },
+  {
+   "path": "2. 💬 About this beta.md",
+   "policy": "replace",
+   "sha256": "9e91c86c4b24ffe1d46d3333632bfa237e5b7638c625621f2dc8990d76e35f32",
+   "known": [
+    "7409af68f361e84eae343e14f994fad88fca1cf047b4e5571a7263cb4ddf3a8e",
+    "920f687718af9d4c6e1232d4ae051cd883d1ed88a2f0c0d3433c3e23220c57b4",
+    "95b4add25c0ffae0f473ac3bc209ea32977f8ba2842f56811fed66f917cf7547",
+    "9e91c86c4b24ffe1d46d3333632bfa237e5b7638c625621f2dc8990d76e35f32"
+   ],
+   "size": 4477
+  },
+  {
+   "path": "3. 🌱 Choose what you see.md",
+   "policy": "replace",
+   "sha256": "0c3224a43246df6989a3e89bec9750732d82b3a68ce67338c16439139f4e33ef",
+   "known": [
+    "0c3224a43246df6989a3e89bec9750732d82b3a68ce67338c16439139f4e33ef"
+   ],
+   "size": 743
+  },
+  {
+   "path": "4. 🚀 Your first week.md",
+   "policy": "replace",
+   "sha256": "e4dd51d45d1435ed6e82d4211e6447b88661ae517e1e73f9590e9b732139e622",
+   "known": [
+    "8de60622be41f8cd59271ce6f9312e22d786465cbaeb57947d3907dd963c4af9",
+    "b3a1a364ab4a9ab6907fe07363db6f3e13339552048a698f564ce43683ea034c",
+    "e4dd51d45d1435ed6e82d4211e6447b88661ae517e1e73f9590e9b732139e622"
+   ],
+   "size": 9655
   },
   {
    "path": "99 - Meta/0. Meta Masterpage.md",
@@ -1649,7 +1884,8 @@
    "known": [
     "99c25ab5aaa3cda6330bf6ee3c80df4395ebe94dbf2848d7e33eecc3b3af3442"
    ],
-   "size": 182
+   "size": 182,
+   "props": "7c4522137acae2f03dbbd2f32fc01ed7b3bcab02b9ec021060bc0dce9fbd54e1"
   },
   {
    "path": "99 - Meta/1. System/Command Library Dashboard.md",
@@ -1658,150 +1894,501 @@
    "known": [
     "0b60495e63ad575b47a53c09e34b07d6caa418d946efc262eff9b0823c24872a"
    ],
-   "size": 240
+   "size": 240,
+   "props": "ac2647750790c773aef12f96f5c3047d761abe3afbdee393ab4a24e4b5f2ee45"
   },
   {
-   "path": "99 - Meta/1. System/Guide/00 Guide index.md",
+   "path": "99 - Meta/1. System/Guide/00. Guide index.md",
    "policy": "replace",
-   "sha256": "5a804179ab5b7b21d64fd3e3dc40fb4b9cae483f3cae50bcd6d17310ed4332b3",
+   "sha256": "4dd89657dca16ff899f821344d75805b8ab8e4d06405bc40d9ade29b20d079e7",
    "known": [
-    "5a804179ab5b7b21d64fd3e3dc40fb4b9cae483f3cae50bcd6d17310ed4332b3"
+    "4dd89657dca16ff899f821344d75805b8ab8e4d06405bc40d9ade29b20d079e7",
+    "b4379fb68553cdac7c9d361b348bd018e4dc20b5de830d8682deb67c0d48cfbb"
    ],
-   "size": 2640
+   "size": 3745
   },
   {
-   "path": "99 - Meta/1. System/Guide/01 The vault in five minutes.md",
+   "path": "99 - Meta/1. System/Guide/01. The vault in five minutes.md",
    "policy": "replace",
-   "sha256": "14be504beca8286c062335392922aa969a7306b3bae0f36752ed36ffb376fe77",
+   "sha256": "c12362a82efb81656291cc5e2da7bfcf89fb2dce549c2225a398d7b9bb2e5cdf",
    "known": [
-    "14be504beca8286c062335392922aa969a7306b3bae0f36752ed36ffb376fe77"
+    "c12362a82efb81656291cc5e2da7bfcf89fb2dce549c2225a398d7b9bb2e5cdf"
    ],
-   "size": 5233
+   "size": 6311
   },
   {
-   "path": "99 - Meta/1. System/Guide/02 Your day.md",
+   "path": "99 - Meta/1. System/Guide/02. Your day.md",
    "policy": "replace",
-   "sha256": "1885f48fddb2ba6a37d96ea57af05d8ce074782cd6f9683dad7bea009d8b93b7",
+   "sha256": "93ff017ab42bc88e546060884f07e8bf1a6881b60ea4546b51f205a4b735861c",
    "known": [
-    "1885f48fddb2ba6a37d96ea57af05d8ce074782cd6f9683dad7bea009d8b93b7"
+    "93ff017ab42bc88e546060884f07e8bf1a6881b60ea4546b51f205a4b735861c",
+    "b6f4b49920e375b373a97b89dba44aab0621350618aa97e7b5266bb606cbd20d"
    ],
-   "size": 8068
+   "size": 7342
   },
   {
-   "path": "99 - Meta/1. System/Guide/03 Planning.md",
+   "path": "99 - Meta/1. System/Guide/03. Planning.md",
    "policy": "replace",
-   "sha256": "4ff82fa903fad18d04d9ad70a889ef868b7cfdd8576a079ea0ee1ce869def269",
+   "sha256": "cabd09201d44d34e63bf2afff4521855f136867710e26723d0a543ff8f01a151",
    "known": [
-    "4ff82fa903fad18d04d9ad70a889ef868b7cfdd8576a079ea0ee1ce869def269"
+    "cabd09201d44d34e63bf2afff4521855f136867710e26723d0a543ff8f01a151"
    ],
-   "size": 6736
+   "size": 7063
   },
   {
-   "path": "99 - Meta/1. System/Guide/04 Your life areas.md",
+   "path": "99 - Meta/1. System/Guide/04. Your life areas.md",
    "policy": "replace",
-   "sha256": "7e842df8792d271ac976faf41a8ce21982b940e8ccc394805b47b17331270903",
+   "sha256": "8951424dae3fecc2e3593df15d3df2ee59c937f68a1b04e22f0201a0aef77e71",
    "known": [
-    "7e842df8792d271ac976faf41a8ce21982b940e8ccc394805b47b17331270903"
+    "8951424dae3fecc2e3593df15d3df2ee59c937f68a1b04e22f0201a0aef77e71",
+    "ef6883d461baaa1cf719feb8f54174c31ebb71c1c03db37627449f9e862f9bc9"
    ],
-   "size": 8718
+   "size": 9513
   },
   {
-   "path": "99 - Meta/1. System/Guide/05 Knowledge.md",
+   "path": "99 - Meta/1. System/Guide/05. Knowledge.md",
    "policy": "replace",
-   "sha256": "f1748c8757f3188b45b010cfcb372fffdb687252fa8203fc3f408b555e8460e6",
+   "sha256": "3b86c73081416bd7da6a678c1dbb382c9e04fba248ce94d71137e0c166d32dd7",
    "known": [
-    "f1748c8757f3188b45b010cfcb372fffdb687252fa8203fc3f408b555e8460e6"
+    "3b86c73081416bd7da6a678c1dbb382c9e04fba248ce94d71137e0c166d32dd7",
+    "58916a0a8b6609b2465c4a18a912eefa3a2db1996540e8dca988dba0c7037433",
+    "d62fb9964cd4ac86d279d14eead9c302e4b894142d84dedd7532d666d08b2263"
    ],
-   "size": 8430
+   "size": 7834
   },
   {
-   "path": "99 - Meta/1. System/Guide/06 Reviews.md",
+   "path": "99 - Meta/1. System/Guide/06. Reviews.md",
    "policy": "replace",
-   "sha256": "b50928890f2942c4e2b82d346ce7ab1953af588fbe29216bfc2abe21064b7300",
+   "sha256": "da3f25c73ad39d8015362200a82bbbd7a3337dcdc4dafd7eff3d8a48c653a893",
    "known": [
-    "b50928890f2942c4e2b82d346ce7ab1953af588fbe29216bfc2abe21064b7300"
+    "384d3104842d5eb42c619ab260f51b1aaf9ff1330b2aef46401245f58d8a620d",
+    "da3f25c73ad39d8015362200a82bbbd7a3337dcdc4dafd7eff3d8a48c653a893"
    ],
-   "size": 6949
+   "size": 6703
   },
   {
-   "path": "99 - Meta/1. System/Guide/07 Make it yours.md",
+   "path": "99 - Meta/1. System/Guide/07. Make it yours.md",
    "policy": "replace",
-   "sha256": "dbc45f4476cd6c3e429078c11ec76d93d27dd8e44b8c41242dafff94a14f8143",
+   "sha256": "20db629854e8bd7a55382fa7d13495d7122b5dbb29b80612150bffe2a6fa76a0",
    "known": [
-    "dbc45f4476cd6c3e429078c11ec76d93d27dd8e44b8c41242dafff94a14f8143"
+    "20db629854e8bd7a55382fa7d13495d7122b5dbb29b80612150bffe2a6fa76a0",
+    "2240df9db85eff9945c9253f5469a6ba04316e8136c42aaeea0d87fef9d28963",
+    "9cfc4eab7b2f477c5926b594129308b0f239d4d38e60aa7d50331d502adf51c0",
+    "f68e35b5d52c239f5a8b22fe8f5b8e0ee1981b32d80d2946c686d119a426872d"
    ],
-   "size": 9829
+   "size": 8177
   },
   {
-   "path": "99 - Meta/1. System/Guide/08 The graph.md",
+   "path": "99 - Meta/1. System/Guide/08. The graph.md",
    "policy": "replace",
-   "sha256": "0e50e3efe92ca2495c2b73618ccbf15762feb675a1d9c039b82b3fd662297e82",
+   "sha256": "bc377dfb5523b5db9ac3379d7b4cebcea88ed37183a24975993258e8d5ef778a",
    "known": [
-    "0e50e3efe92ca2495c2b73618ccbf15762feb675a1d9c039b82b3fd662297e82"
+    "bc377dfb5523b5db9ac3379d7b4cebcea88ed37183a24975993258e8d5ef778a",
+    "fe5c4abcb5a6e79dae03bc0044c77ef23a4261e3639ffc3b481a4377d1bf2b3d"
    ],
-   "size": 16030
+   "size": 10131
   },
   {
-   "path": "99 - Meta/1. System/Guide/09 Sage.md",
+   "path": "99 - Meta/1. System/Guide/09. Sage.md",
    "policy": "replace",
-   "sha256": "e1f8f1e7471e32109bb2446f282530fd712b2ff65656212c1117a707a8c98282",
+   "sha256": "633bb5386877ad8ac9a71eda9c7c7f786369c4d20c943bce19bd2ae4a593b04a",
    "known": [
-    "e1f8f1e7471e32109bb2446f282530fd712b2ff65656212c1117a707a8c98282"
+    "633bb5386877ad8ac9a71eda9c7c7f786369c4d20c943bce19bd2ae4a593b04a",
+    "89c87308907dd3915d27796483deb72e57345f683b250015c153f389efc77ee3",
+    "b6c697171f6539011c7e1267497ae672c8f5f1c2a0c5475c91968495c44d2c52"
    ],
-   "size": 11106
+   "size": 11514
   },
   {
-   "path": "99 - Meta/1. System/Guide/10 The example files.md",
+   "path": "99 - Meta/1. System/Guide/10. The example files.md",
    "policy": "replace",
-   "sha256": "f12e61ce15a67a63e8bbcbb3e371707c7a6754b65a7837c2b65db141884ff8a0",
+   "sha256": "31600607a1ec6d941c9f9189427190feb2fd621032c9b8c1e704f2d74b27b132",
    "known": [
-    "f12e61ce15a67a63e8bbcbb3e371707c7a6754b65a7837c2b65db141884ff8a0"
+    "20755c73d0350c0408c8c21d580223a27409e93944f6c27040b109deab2e3f29",
+    "31600607a1ec6d941c9f9189427190feb2fd621032c9b8c1e704f2d74b27b132",
+    "d9f5c2a3abbb0e5ba08e9836f7c6819631db5686c84f1ff739e3285e80a6d776"
    ],
-   "size": 8497
+   "size": 6793
   },
   {
-   "path": "99 - Meta/1. System/Guide/11 Settings, licence, backup and updates.md",
+   "path": "99 - Meta/1. System/Guide/11. Settings, licence, backup and updates.md",
    "policy": "replace",
-   "sha256": "aab3defdb3644cf3a22d7afc4137f2305b3528099fbc3ddd7248d0ed41322370",
+   "sha256": "308a6d2dabaebebf842f64ebcfd50d60c5e0262a365f60e5533f888363396869",
    "known": [
-    "aab3defdb3644cf3a22d7afc4137f2305b3528099fbc3ddd7248d0ed41322370"
+    "308a6d2dabaebebf842f64ebcfd50d60c5e0262a365f60e5533f888363396869",
+    "4860fc565b5adf5c886496e859f85f665f62f5ebaaa07697dfcd90f0e4ff8d42",
+    "85bf63ab33537d8325c39b9f5e34c2f445dab25bdf6bc76ddf5c75d16d3de84d",
+    "b9068c26c4f118c553a00e412de7b29800ba812591b92ec8dd90497442d07d75"
    ],
-   "size": 13063
+   "size": 12184
   },
   {
-   "path": "99 - Meta/1. System/Guide/12 Troubleshooting and FAQ.md",
+   "path": "99 - Meta/1. System/Guide/12. Troubleshooting and FAQ.md",
    "policy": "replace",
-   "sha256": "be30e0eb7c19c00959bfcef47abf11d4f6c41acd71da597e7824617cea6c05d6",
+   "sha256": "e35e39481a8a1571d60a2c45910a1bfd07884a6517cf6e23fe04fd656ed3e3a2",
    "known": [
-    "6bc2b69f92f9f900cc556da67b712207409232fb939cc1ea21b5b4b0a0423f3d",
-    "be30e0eb7c19c00959bfcef47abf11d4f6c41acd71da597e7824617cea6c05d6"
+    "500f866bfd35331b7afb51ba6b4922d569c93ec85ba6021d30fbd8bd174d69b7",
+    "952190b83c69304892e0b49f1eced617b61268a0b698dfb7c8d16f4ce1377cf4",
+    "e35e39481a8a1571d60a2c45910a1bfd07884a6517cf6e23fe04fd656ed3e3a2"
    ],
-   "size": 13695
+   "size": 11864
   },
   {
-   "path": "99 - Meta/1. System/Guide/Cheat sheet.md",
+   "path": "99 - Meta/1. System/Guide/13. The rules of the vault.md",
    "policy": "replace",
-   "sha256": "6b184f2cc26c33ca4a5cbd4a352c9578fde4c272ea7c46d7f653a1bb6b5f8167",
+   "sha256": "82d17298403969b775d176931f7a1d8d7b4a7aca3ba8744f0d36842aad4816b3",
    "known": [
-    "6b184f2cc26c33ca4a5cbd4a352c9578fde4c272ea7c46d7f653a1bb6b5f8167"
+    "82d17298403969b775d176931f7a1d8d7b4a7aca3ba8744f0d36842aad4816b3"
    ],
-   "size": 6884
+   "size": 4810
   },
   {
-   "path": "99 - Meta/1. System/Guide/The rules of the vault.md",
+   "path": "99 - Meta/1. System/Guide/14. Cheat sheet.md",
    "policy": "replace",
-   "sha256": "744c461151e663a5628401b78a95f1caa635a6da563a0c2e01175908b5a4e563",
+   "sha256": "4148889ca2f149c73229f555c6565838223ba9fbb75d6f31b6f8216a84b82fc5",
    "known": [
-    "744c461151e663a5628401b78a95f1caa635a6da563a0c2e01175908b5a4e563"
+    "4148889ca2f149c73229f555c6565838223ba9fbb75d6f31b6f8216a84b82fc5",
+    "6562292c51f2450f77a00a6c9a5254098d553f5091cb42d166ed2a13647b4cb0",
+    "b03e6c39860f420636331e979efaae5be828d0bd0390a7ff981faef1635bd45e"
    ],
-   "size": 4813
+   "size": 6823
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Credits and sources.md",
+   "policy": "replace",
+   "sha256": "131ed9d51357128c3ea6c78e98b9915cfdb37271df389a1b61f463ef5f16d6ab",
+   "known": [
+    "131ed9d51357128c3ea6c78e98b9915cfdb37271df389a1b61f463ef5f16d6ab",
+    "7b997039f7d68fad535430d04edb45b189a40300b39460a5066b0ae36e96a8f8",
+    "d409bdc8ccf67d0b975bc1dafc40503fd7d5f4fa1fe25ea4f39bc46d0b77a47b"
+   ],
+   "size": 183232
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/Lucide icons.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+   "known": [],
+   "size": 3208
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/Meta Bind - what Sylvics changed.md",
+   "policy": "replace",
+   "sha256": "27144db4df32b6cfba44f198d5b7be1728daead6683a89fbed7689e11554ccf8",
+   "known": [],
+   "size": 1026
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/README.md",
+   "policy": "replace",
+   "sha256": "d9823f3216a68c914b948c663c6829d049ff037ef2b985196c739c188de2a8eb",
+   "known": [
+    "1aea4b0e0a7653d7e9af309530157cc94c05cf49f5861d96b6c5a6674f762f7a",
+    "bb196422acb98e6f53c0dcea0c0eee204b57b0b82bab31aece872b9c1d5d782a",
+    "d9823f3216a68c914b948c663c6829d049ff037ef2b985196c739c188de2a8eb"
+   ],
+   "size": 5508
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/dataview.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "17aef9ec4eb5b89ff105e257ae1d5c84adb3af0b6f596ae1c5726093bec6801c",
+   "known": [
+    "17aef9ec4eb5b89ff105e257ae1d5c84adb3af0b6f596ae1c5726093bec6801c"
+   ],
+   "size": 1070
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/fflate.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551",
+   "known": [],
+   "size": 1069
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/font-Fraunces.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "cd3384cafac6f2bddc3955273958a2e029f97027c8037ac539ef5744a77b579e",
+   "known": [],
+   "size": 4504
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/font-Inter.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+   "known": [],
+   "size": 4477
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/homepage.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "8c6c708fc452cae0a0dd2476afe143f086761b974594d4bdb37946803def34ac",
+   "known": [
+    "8c6c708fc452cae0a0dd2476afe143f086761b974594d4bdb37946803def34ac"
+   ],
+   "size": 1074
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/huggingface-jinja.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "d6e7b19451c1b3d1d66353bb4b1274138953b3bfd9ae60c56e77b1f548796982",
+   "known": [],
+   "size": 1069
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-chart.js.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "41a84aa2caba645f966a18d9c2056b73e6d3a81d80bc0046bc0011a2634d4cce",
+   "known": [
+    "41a84aa2caba645f966a18d9c2056b73e6d3a81d80bc0046bc0011a2634d4cce"
+   ],
+   "size": 1093
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-clsx.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97",
+   "known": [
+    "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97"
+   ],
+   "size": 1104
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-esm-env.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "6df5276ee7531fcc5446f19082c12e77bb6c5f081fd2b6d6cf88180a5ee36acd",
+   "known": [
+    "6df5276ee7531fcc5446f19082c12e77bb6c5f081fd2b6d6cf88180a5ee36acd"
+   ],
+   "size": 1063
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-js-yaml.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550",
+   "known": [
+    "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550"
+   ],
+   "size": 1084
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-kurkle-color.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "89ba0032731489153d552db918b727feb05128cf9eca20092875a9ad14147671",
+   "known": [
+    "89ba0032731489153d552db918b727feb05128cf9eca20092875a9ad14147671"
+   ],
+   "size": 1085
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-marked.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c",
+   "known": [
+    "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+   ],
+   "size": 2942
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-moment.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "8f38f320bbf5eb84c08e08676f7ee1d2204ebe5797f6a090d077329cf212fca3",
+   "known": [
+    "8f38f320bbf5eb84c08e08676f7ee1d2204ebe5797f6a090d077329cf212fca3"
+   ],
+   "size": 1075
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-onnxruntime-web.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+   "known": [
+    "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+   ],
+   "size": 1073
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-svelte.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "06257f4847b13a49a039efb17b944c141e71b12fd8d231b362d86919067d77a3",
+   "known": [
+    "06257f4847b13a49a039efb17b944c141e71b12fd8d231b362d86919067d77a3"
+   ],
+   "size": 1126
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-three.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+   "known": [
+    "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+   ],
+   "size": 1081
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/lib-transformers.js.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "known": [
+    "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   ],
+   "size": 11358
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/obsidian-collapse-all-plugin.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "3d3603432cfb54d2e805862d112d26a8c6a01e8603ed20a1cf98a29d474c016b",
+   "known": [
+    "3d3603432cfb54d2e805862d112d26a8c6a01e8603ed20a1cf98a29d474c016b"
+   ],
+   "size": 1069
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/obsidian-emoji-toolbar.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "e5f8d6a307cf373abbc6cfdf4ae138a13178f4bcf52682c959cbb0cb65bac11f",
+   "known": [
+    "e5f8d6a307cf373abbc6cfdf4ae138a13178f4bcf52682c959cbb0cb65bac11f"
+   ],
+   "size": 1479
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/obsidian-meta-bind-plugin.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+   "known": [
+    "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+   ],
+   "size": 35149
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/obsidian-outliner.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "e5c5729389713a8c0164302faae6db8911a82083309579a88c2c2ff020e52550",
+   "known": [
+    "e5c5729389713a8c0164302faae6db8911a82083309579a88c2c2ff020e52550"
+   ],
+   "size": 1061
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/obsidian-sidebar-toggler.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "b69ad4f23f82c5ae9a6e48270ec364c383ec22df816883adcfb03021870fda4e",
+   "known": [
+    "b69ad4f23f82c5ae9a6e48270ec364c383ec22df816883adcfb03021870fda4e"
+   ],
+   "size": 1076
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/obsidian-style-settings.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+   "known": [
+    "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+   ],
+   "size": 35148
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/pretty-properties.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "4f68d5cf6dfd2625066c9c0a3298d0548ddae16bbfb70bf50e9209c4a0db827a",
+   "known": [
+    "4f68d5cf6dfd2625066c9c0a3298d0548ddae16bbfb70bf50e9209c4a0db827a"
+   ],
+   "size": 1075
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/propmove.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "03574c6462cc5c7dd43b6103b5094236e0f4d64830d066a979546ae84e222d9b",
+   "known": [
+    "03574c6462cc5c7dd43b6103b5094236e0f4d64830d066a979546ae84e222d9b"
+   ],
+   "size": 1064
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/recent-files-obsidian.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+   "known": [
+    "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+   ],
+   "size": 35149
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/snippet-Komorebi-Dashboard.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "d4439b49ab89eaa75dff0d3d2238a05117ec9fed0890cc621ea2bb01da270efe",
+   "known": [
+    "d4439b49ab89eaa75dff0d3d2238a05117ec9fed0890cc621ea2bb01da270efe"
+   ],
+   "size": 1063
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/snippet-Obsidian-Colored-Sidebar.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "35edc16b66d10806717f14e349c88cd255163164822299167c46e0404cbbbb2e",
+   "known": [
+    "35edc16b66d10806717f14e349c88cd255163164822299167c46e0404cbbbb2e"
+   ],
+   "size": 1074
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/templater-obsidian.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+   "known": [
+    "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+   ],
+   "size": 34523
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/Licenses/theme-AnuPpuccin.LICENSE.txt",
+   "policy": "replace",
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+   "known": [
+    "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+   ],
+   "size": 35149
+  },
+  {
+   "path": "99 - Meta/1. System/Legal/THIRD-PARTY-NOTICES.md",
+   "policy": "replace",
+   "sha256": "41951470cdb0881f8a5db8e7db8d8d2818edb001291135d402553e619bf146e4",
+   "known": [
+    "41951470cdb0881f8a5db8e7db8d8d2818edb001291135d402553e619bf146e4"
+   ],
+   "size": 1254
   },
   {
    "path": "99 - Meta/1. System/Library Index.md",
    "policy": "merge-body",
    "sha256": "05e3e7d4f240f88e7ac8921a2d779156a794bfd75374e7d1086a86674471e154",
-   "known": [],
-   "size": 137
+   "known": [
+    "05e3e7d4f240f88e7ac8921a2d779156a794bfd75374e7d1086a86674471e154"
+   ],
+   "size": 137,
+   "props": "59c24911452d8d80a835024df54ee633d2741cb02f0bcd360be98a33a2ed0f4a"
+  },
+  {
+   "path": "99 - Meta/1. System/Opening the vault.md",
+   "policy": "merge-body",
+   "sha256": "e7f853c8a3af42dd8e30b5152edcb2fcfe67ec5f14e2242609c5c1ad3779a4c2",
+   "known": [
+    "e7f853c8a3af42dd8e30b5152edcb2fcfe67ec5f14e2242609c5c1ad3779a4c2"
+   ],
+   "size": 869,
+   "props": "c5ed6f4e035dc15a07f248ff948b0a2643850fcb9b91b7dccd998c1855c3a430"
+  },
+  {
+   "path": "99 - Meta/1. System/Registries/Example Files Manifest.json",
+   "policy": "replace",
+   "sha256": "8116f2bf1cb2d4eb5b8fa990ce374df7216087005580ed4e6d719b0035f1a0ae",
+   "known": [
+    "3cf03dd2a3404edd225d149e9073d63b4d82096051aed44b2bc4d096d8014870",
+    "8116f2bf1cb2d4eb5b8fa990ce374df7216087005580ed4e6d719b0035f1a0ae"
+   ],
+   "size": 202972
   },
   {
    "path": "99 - Meta/1. System/System Health Dashboard.md",
@@ -1810,7 +2397,8 @@
    "known": [
     "c72fb0716946d9e67e65ee65ecb41a6ac61777b4e4c08ffd39f0d942b0d40765"
    ],
-   "size": 223
+   "size": 223,
+   "props": "b7d23963f4e15b36b22f18e7eed7c9548f864b97a57092dcdf404b0b9e2ba6e7"
   },
   {
    "path": "99 - Meta/2. Templates/1. 🚀 Planning/1. ⚖️ Alignment/Template - Affirmation.md",
@@ -1923,29 +2511,32 @@
   {
    "path": "99 - Meta/2. Templates/1. 🚀 Planning/3. 🚀 Execution/Template - Assignment.md",
    "policy": "replace",
-   "sha256": "50625fa50ab65efb6a0d8a82f73c1d1d6547895162e713ddb2ff1daddd944f04",
+   "sha256": "ddf440ba3722a2567d1f91ec78758c33b22f77f49370ce583e6f332f90e85fce",
    "known": [
-    "50625fa50ab65efb6a0d8a82f73c1d1d6547895162e713ddb2ff1daddd944f04"
+    "50625fa50ab65efb6a0d8a82f73c1d1d6547895162e713ddb2ff1daddd944f04",
+    "ddf440ba3722a2567d1f91ec78758c33b22f77f49370ce583e6f332f90e85fce"
    ],
-   "size": 7528
+   "size": 7516
   },
   {
    "path": "99 - Meta/2. Templates/1. 🚀 Planning/3. 🚀 Execution/Template - Decision.md",
    "policy": "replace",
-   "sha256": "ab8497fa8e9764e3ae70db51b0d676c219bb008d70647b4391f5e79acbb40073",
+   "sha256": "93f103ee92d2101d5435553274cf4d6c2a0e6a18dddeeeeebcb837928fefe49e",
    "known": [
+    "93f103ee92d2101d5435553274cf4d6c2a0e6a18dddeeeeebcb837928fefe49e",
     "ab8497fa8e9764e3ae70db51b0d676c219bb008d70647b4391f5e79acbb40073"
    ],
-   "size": 8159
+   "size": 8141
   },
   {
    "path": "99 - Meta/2. Templates/1. 🚀 Planning/3. 🚀 Execution/Template - Exam.md",
    "policy": "replace",
-   "sha256": "e195c6ae32e389d6be0a3a3631d06cca7df453599766dbae07ce4b6a7588fd53",
+   "sha256": "017b68594e071fc87e28c2a7eb598ce18bd5a598da8eb142db04b4e3162e550f",
    "known": [
+    "017b68594e071fc87e28c2a7eb598ce18bd5a598da8eb142db04b4e3162e550f",
     "e195c6ae32e389d6be0a3a3631d06cca7df453599766dbae07ce4b6a7588fd53"
    ],
-   "size": 5090
+   "size": 5078
   },
   {
    "path": "99 - Meta/2. Templates/1. 🚀 Planning/3. 🚀 Execution/Template - Project.md",
@@ -1977,20 +2568,22 @@
   {
    "path": "99 - Meta/2. Templates/1. 🚀 Planning/4. 🌌 Latent/Template - Bucket.md",
    "policy": "replace",
-   "sha256": "f2de610b756d3784168be5a743a55a0303fb2ef99f74320fbd9c5bef02393a72",
+   "sha256": "92d15f26d93855a77d3e9b0dc99058b6263a962b147fa28d3e194b0c6440b793",
    "known": [
+    "92d15f26d93855a77d3e9b0dc99058b6263a962b147fa28d3e194b0c6440b793",
     "f2de610b756d3784168be5a743a55a0303fb2ef99f74320fbd9c5bef02393a72"
    ],
-   "size": 7346
+   "size": 7332
   },
   {
    "path": "99 - Meta/2. Templates/1. 🚀 Planning/4. 🌌 Latent/Template - Idea.md",
    "policy": "replace",
-   "sha256": "172bb18e82b4423e2569573623ee53dfdcfecf9abe9e914ee09a777ac37e81d1",
+   "sha256": "ec6a89260524a3c46fe1b8cde58e49f3c48a8750b02caf05e12ac7493f16f1ac",
    "known": [
-    "172bb18e82b4423e2569573623ee53dfdcfecf9abe9e914ee09a777ac37e81d1"
+    "172bb18e82b4423e2569573623ee53dfdcfecf9abe9e914ee09a777ac37e81d1",
+    "ec6a89260524a3c46fe1b8cde58e49f3c48a8750b02caf05e12ac7493f16f1ac"
    ],
-   "size": 7153
+   "size": 7147
   },
   {
    "path": "99 - Meta/2. Templates/1. 🚀 Planning/4. 🌌 Latent/Template - Jot.md",
@@ -2004,11 +2597,12 @@
   {
    "path": "99 - Meta/2. Templates/1. 🚀 Planning/4. 🌌 Latent/Template - Pending Decision.md",
    "policy": "replace",
-   "sha256": "250012c4cde95f899be9a5d6e3ada74d25559ab00a5787580924824e8cf1a487",
+   "sha256": "84a9f070d453fad83ffb1687335c9bc18669cb814f5b56ef107ba8e7969c55fa",
    "known": [
-    "250012c4cde95f899be9a5d6e3ada74d25559ab00a5787580924824e8cf1a487"
+    "250012c4cde95f899be9a5d6e3ada74d25559ab00a5787580924824e8cf1a487",
+    "84a9f070d453fad83ffb1687335c9bc18669cb814f5b56ef107ba8e7969c55fa"
    ],
-   "size": 8546
+   "size": 8540
   },
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/0. Life Areas/Template - Life Area.md",
@@ -2040,11 +2634,13 @@
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/1. 🏋️ Health/Template - Health Protocols.md",
    "policy": "replace",
-   "sha256": "42cf5a9dc71cd73c6c6a56a4d1833656fca14d012f36f9c5c35ef2d117f572ca",
+   "sha256": "e41348d3e4d742c7b1b0569404c4d4d5b7d9c9c7162679437d1ac9f107e40704",
    "known": [
-    "42cf5a9dc71cd73c6c6a56a4d1833656fca14d012f36f9c5c35ef2d117f572ca"
+    "42cf5a9dc71cd73c6c6a56a4d1833656fca14d012f36f9c5c35ef2d117f572ca",
+    "a563c9b9ec415d7c7469e0184d18a591f02b635d14bef943da6627692e9c2636",
+    "e41348d3e4d742c7b1b0569404c4d4d5b7d9c9c7162679437d1ac9f107e40704"
    ],
-   "size": 8534
+   "size": 8328
   },
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/1. 🏋️ Health/Template - Ingredient.md",
@@ -2076,11 +2672,12 @@
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/1. 🏋️ Health/Template - Recipe.md",
    "policy": "replace",
-   "sha256": "9790fe8a95629b440809b5a9443e73fef3e0977aa96c59aa9488a8db176219a0",
+   "sha256": "50d7e6807851fd1d66b3d9062948b0c838143656e4393fabeda7a244f04f412f",
    "known": [
+    "50d7e6807851fd1d66b3d9062948b0c838143656e4393fabeda7a244f04f412f",
     "9790fe8a95629b440809b5a9443e73fef3e0977aa96c59aa9488a8db176219a0"
    ],
-   "size": 5743
+   "size": 5559
   },
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/1. 🏋️ Health/Template - Recovery Protocol.md",
@@ -2094,11 +2691,12 @@
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/1. 🏋️ Health/Template - Supplement.md",
    "policy": "replace",
-   "sha256": "3fc05a14b9b1d36e6fead3ae626e547e8e608a1c788213ffce8ad45c7b12bc58",
+   "sha256": "e9f240e2fe75eb84bd77a9f0d0e50393e209e6b2c23a00a639299408dad75ce6",
    "known": [
-    "3fc05a14b9b1d36e6fead3ae626e547e8e608a1c788213ffce8ad45c7b12bc58"
+    "3fc05a14b9b1d36e6fead3ae626e547e8e608a1c788213ffce8ad45c7b12bc58",
+    "e9f240e2fe75eb84bd77a9f0d0e50393e209e6b2c23a00a639299408dad75ce6"
    ],
-   "size": 10622
+   "size": 10529
   },
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/1. 🏋️ Health/Template - Workout Routine.md",
@@ -2175,11 +2773,12 @@
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/3. 💼 Business & Career/Template - Course Hub.md",
    "policy": "replace",
-   "sha256": "bde4024f07f90842bcd18266ba99663f5754fdeb6c800507958f0efb8e4b0684",
+   "sha256": "47de44a0176bb5f916337aaaf52426cddae3a1828cfee594c0af7036bdb1cabf",
    "known": [
+    "47de44a0176bb5f916337aaaf52426cddae3a1828cfee594c0af7036bdb1cabf",
     "bde4024f07f90842bcd18266ba99663f5754fdeb6c800507958f0efb8e4b0684"
    ],
-   "size": 4353
+   "size": 4344
   },
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/3. 💼 Business & Career/Template - Meeting.md",
@@ -2319,11 +2918,12 @@
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/5. 🏡 Home & Environment/Template - Routine.md",
    "policy": "replace",
-   "sha256": "f67e80ca7581042389b36810e8e114454acb67f8ef2fff455f3e77f2a461b4c0",
+   "sha256": "4ecdd1c52daf6539cafb2ac72389aa9b95de1bac6d3478606573009c00f7ee8b",
    "known": [
+    "4ecdd1c52daf6539cafb2ac72389aa9b95de1bac6d3478606573009c00f7ee8b",
     "f67e80ca7581042389b36810e8e114454acb67f8ef2fff455f3e77f2a461b4c0"
    ],
-   "size": 1964
+   "size": 1953
   },
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/5. 🏡 Home & Environment/Template - Vendor.md",
@@ -2409,11 +3009,12 @@
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/8. 🧘 Spirituality & Meaning/Template - Meditation Protocol.md",
    "policy": "replace",
-   "sha256": "569fadbe3ec24f8c5114bbe62729b6bd71f58b1ba5213b22e2d873d1b3bb0a2f",
+   "sha256": "cbf349fb762c13df393165e839dca833c6683285c82e6d92cd0cf591c7e1fadc",
    "known": [
-    "569fadbe3ec24f8c5114bbe62729b6bd71f58b1ba5213b22e2d873d1b3bb0a2f"
+    "569fadbe3ec24f8c5114bbe62729b6bd71f58b1ba5213b22e2d873d1b3bb0a2f",
+    "cbf349fb762c13df393165e839dca833c6683285c82e6d92cd0cf591c7e1fadc"
    ],
-   "size": 5532
+   "size": 5380
   },
   {
    "path": "99 - Meta/2. Templates/2. 🗺️ Areas/8. 🧘 Spirituality & Meaning/Template - Mentorship Profile.md",
@@ -2454,8 +3055,9 @@
   {
    "path": "99 - Meta/2. Templates/3. 📚 Resources/1. 🛠️ Tools & Assets/Template - Tool.md",
    "policy": "replace",
-   "sha256": "d2674e53f087c621e8ddae00efa94574978bfb3683eaec412426238489ccc493",
+   "sha256": "b9c07298e3f90d23cc7a7dfa0c26ee8278170d03a978d54c5f066c7505163442",
    "known": [
+    "b9c07298e3f90d23cc7a7dfa0c26ee8278170d03a978d54c5f066c7505163442",
     "d2674e53f087c621e8ddae00efa94574978bfb3683eaec412426238489ccc493"
    ],
    "size": 9493
@@ -2472,8 +3074,9 @@
   {
    "path": "99 - Meta/2. Templates/3. 📚 Resources/2. 🗄️ Reference Library/Template - Reference.md",
    "policy": "replace",
-   "sha256": "c8492e3472bd4b609f84cec5ce94b42228945d0f2510f4beda88553f9d4773b4",
+   "sha256": "328750bcfce338ef39ab00a8ba73dee9bfb756f2ad5b992a256f1e696f3b2707",
    "known": [
+    "328750bcfce338ef39ab00a8ba73dee9bfb756f2ad5b992a256f1e696f3b2707",
     "c8492e3472bd4b609f84cec5ce94b42228945d0f2510f4beda88553f9d4773b4"
    ],
    "size": 4783
@@ -2508,11 +3111,12 @@
   {
    "path": "99 - Meta/2. Templates/3. 📚 Resources/3. 🌐 Entities/Template - Company.md",
    "policy": "replace",
-   "sha256": "68960b3c7a97236ff7652ce7542668d0f2fe80eb3b2f5a017676a47dcba5fd82",
+   "sha256": "3ab8234b43c6e52020fdd345566220c6ab83336347901bbc56b9e5eb68a2ff78",
    "known": [
+    "3ab8234b43c6e52020fdd345566220c6ab83336347901bbc56b9e5eb68a2ff78",
     "68960b3c7a97236ff7652ce7542668d0f2fe80eb3b2f5a017676a47dcba5fd82"
    ],
-   "size": 19458
+   "size": 19430
   },
   {
    "path": "99 - Meta/2. Templates/3. 📚 Resources/3. 🌐 Entities/Template - Culture.md",
@@ -2886,11 +3490,12 @@
   {
    "path": "99 - Meta/2. Templates/5. 📅 Journal/Template - Weekly.md",
    "policy": "replace",
-   "sha256": "5c44aadad24f95afed076c08fa58dd614f9d11a9d754db2df53db25076bcc1aa",
+   "sha256": "c9b2be05e448f0dbdc202edde9b945b9307ca8f8fc90469241f596cb14d802c5",
    "known": [
-    "5c44aadad24f95afed076c08fa58dd614f9d11a9d754db2df53db25076bcc1aa"
+    "5c44aadad24f95afed076c08fa58dd614f9d11a9d754db2df53db25076bcc1aa",
+    "c9b2be05e448f0dbdc202edde9b945b9307ca8f8fc90469241f596cb14d802c5"
    ],
-   "size": 3140
+   "size": 3149
   },
   {
    "path": "99 - Meta/2. Templates/5. 📅 Journal/Template - Yearly.md",
@@ -3413,11 +4018,12 @@
   {
    "path": "99 - Meta/4. Attachments/3. Sylvics Art/Banners/00. Banner Artist Credits.md",
    "policy": "replace",
-   "sha256": "b6e397daa7a498016f2140e14d685f39dc0bb1035f3eb340a9272830fcfe7e51",
+   "sha256": "602063b5a92141bd1acfb156963c33244a595aa6213dcb520b8cc8474f0ecfa2",
    "known": [
+    "602063b5a92141bd1acfb156963c33244a595aa6213dcb520b8cc8474f0ecfa2",
     "b6e397daa7a498016f2140e14d685f39dc0bb1035f3eb340a9272830fcfe7e51"
    ],
-   "size": 1397
+   "size": 1351
   },
   {
    "path": "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Analytics Hub - Body.gif",
@@ -5180,6 +5786,16 @@
    "binary": true
   },
   {
+   "path": "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Guide.gif",
+   "policy": "replace",
+   "sha256": "e84c32fc967b18d001f15029bee51af115ca24bb3afb52a363ded6a9bbbfe3f5",
+   "known": [
+    "e84c32fc967b18d001f15029bee51af115ca24bb3afb52a363ded6a9bbbfe3f5"
+   ],
+   "size": 713834,
+   "binary": true
+  },
+  {
    "path": "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Hacker Hologram Panels Setup.png",
    "policy": "replace",
    "sha256": "834825eb9467ed905207a82889a553d38858df1f48efb7d264a90c938b04568f",
@@ -5686,6 +6302,46 @@
     "37b75748ad2dfc4494328bf9ff30ac44a3b0e61f8ab24e326706e2f25e5a52bb"
    ],
    "size": 75498,
+   "binary": true
+  },
+  {
+   "path": "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Onboarding - About this beta.gif",
+   "policy": "replace",
+   "sha256": "99675dde9f6c535f064323b76edf276fb9c2e1fa6146908bdec44bfc63263798",
+   "known": [
+    "99675dde9f6c535f064323b76edf276fb9c2e1fa6146908bdec44bfc63263798"
+   ],
+   "size": 614318,
+   "binary": true
+  },
+  {
+   "path": "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Onboarding - Choose what you see.gif",
+   "policy": "replace",
+   "sha256": "0d145de8a9900cf17b8ed4020061838aa1f13dcec2e2b18ed76f1da1f34ba609",
+   "known": [
+    "0d145de8a9900cf17b8ed4020061838aa1f13dcec2e2b18ed76f1da1f34ba609"
+   ],
+   "size": 1114240,
+   "binary": true
+  },
+  {
+   "path": "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Onboarding - Start Here.gif",
+   "policy": "replace",
+   "sha256": "a2014a83701ebfba1dc104a561d8554c8afcaa45cd7ac1571710379bfd403113",
+   "known": [
+    "a2014a83701ebfba1dc104a561d8554c8afcaa45cd7ac1571710379bfd403113"
+   ],
+   "size": 599602,
+   "binary": true
+  },
+  {
+   "path": "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Onboarding - Welcome.gif",
+   "policy": "replace",
+   "sha256": "75855b58b2f78bd4b94b0a8bb7e6bc20884011bf051107236ab91035a6dbba54",
+   "known": [
+    "75855b58b2f78bd4b94b0a8bb7e6bc20884011bf051107236ab91035a6dbba54"
+   ],
+   "size": 803875,
    "binary": true
   },
   {
@@ -8306,42 +8962,6 @@
    ],
    "size": 259587,
    "binary": true
-  },
-  {
-   "path": "🌱 Choose what you see.md",
-   "policy": "replace",
-   "sha256": "9cfcc00a3e5bf953646a9e4181d0646a7faab4de801dfc07c731af7f589914e9",
-   "known": [
-    "9cfcc00a3e5bf953646a9e4181d0646a7faab4de801dfc07c731af7f589914e9"
-   ],
-   "size": 269
-  },
-  {
-   "path": "👋 Welcome to The Sylvics Vault.md",
-   "policy": "replace",
-   "sha256": "a9c869562e055880379919c508714953c8fa122195a86ed53ab087427b938845",
-   "known": [
-    "a9c869562e055880379919c508714953c8fa122195a86ed53ab087427b938845"
-   ],
-   "size": 1038
-  },
-  {
-   "path": "💬 About this beta.md",
-   "policy": "replace",
-   "sha256": "1d60a19b0f2dd8ad229f9768a843ac14f034df0fc785efc48a32e95e56e32f0c",
-   "known": [
-    "1d60a19b0f2dd8ad229f9768a843ac14f034df0fc785efc48a32e95e56e32f0c"
-   ],
-   "size": 1939
-  },
-  {
-   "path": "🚀 Start Here.md",
-   "policy": "replace",
-   "sha256": "78260ab5d7c2221f457a6401205d20a1dbff0aa336f062e2b0899885cab97c39",
-   "known": [
-    "78260ab5d7c2221f457a6401205d20a1dbff0aa336f062e2b0899885cab97c39"
-   ],
-   "size": 5052
   }
  ]
 }

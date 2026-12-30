@@ -1,0 +1,2342 @@
+{
+  "version": 1,
+  "generated": "2026-10-27",
+  "attachments": [
+    "04 - Resources/1. 🛠️ Tools & Assets/1. ⚙️ Software & Apps/2. Writing & Notes/Issue draft skeleton.txt",
+    "04 - Resources/1. 🛠️ Tools & Assets/1. ⚙️ Software & Apps/2. Writing & Notes/Newsletter send checklist.txt",
+    "04 - Resources/1. 🛠️ Tools & Assets/1. ⚙️ Software & Apps/4. Study Tools/A-B test sample size sheet.xlsx",
+    "04 - Resources/1. 🛠️ Tools & Assets/1. ⚙️ Software & Apps/4. Study Tools/Bayes practice set.txt",
+    "04 - Resources/1. 🛠️ Tools & Assets/1. ⚙️ Software & Apps/4. Study Tools/Statistics flashcard deck.csv",
+    "04 - Resources/1. 🛠️ Tools & Assets/1. ⚙️ Software & Apps/5. Work Tools/Carrier-data interview guide.txt",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/1. Cheat Sheets/Git everyday commands.sh",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/1. Cheat Sheets/Markdown and Obsidian syntax.txt",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/1. Cheat Sheets/Regex patterns.txt",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/1. Cheat Sheets/Spreadsheet formulas.csv",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/1. Cheat Sheets/Terminal basics.sh",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/2. Starter Templates/CSS reset.css",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/2. Starter Templates/Gitignore starter.txt",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/2. Starter Templates/HTML page starter.html",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/2. Starter Templates/Python script starter.py",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/3. Python Scripts/Bank export tidy-up script.py",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/3. Python Scripts/Find duplicate files.py",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/3. Python Scripts/Rename photos by date.py",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/3. Python Scripts/Sample size calculator script.py",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/3. Python Scripts/Subscriber growth chart script.py",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/4. Snippets/Bayes update on a grid.py",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/4. Snippets/Confidence interval for a proportion.py",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/4. Snippets/Everyday SQL patterns.sql",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/4. Snippets/JavaScript one-liners.js",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/5. Web Projects/Interval slider page.html",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/5. Web Projects/Newsletter archive page.html",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/6. Setup Backups/Reading column snippet.css",
+    "04 - Resources/1. 🛠️ Tools & Assets/2. 💻 Code Repositories/6. Setup Backups/Vault hotkeys and saved searches.json",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/1. Colour & Palettes/Colour wheel and harmonies.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/1. Colour & Palettes/Grey value scale.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/1. Colour & Palettes/Six everyday palettes.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/2. Reference Sheets/Figure and head proportions.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/2. Reference Sheets/Light and shadow on a sphere.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/2. Reference Sheets/Paper and screen sizes.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/2. Reference Sheets/Perspective grids.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/3. Icons & Symbols/Bathtub diagram set.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/3. Icons & Symbols/Everyday icon set.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/3. Icons & Symbols/Feedback loop symbols.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/3. Icons & Symbols/Hand-drawn map symbols.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/4. Fonts & Type/Large-print card template.html",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/4. Fonts & Type/Number style.txt",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/4. Fonts & Type/Readable sizes.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/4. Fonts & Type/Typeface pairing specimen.html",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/5. Templates & Layouts/House style for charts.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/5. Templates & Layouts/Newsletter header template.html",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/5. Templates & Layouts/Two-page workshop summary.html",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/5. Templates & Layouts/Workshop slide master.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/6. Photographs & Textures/Averley quay prints.png",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/6. Photographs & Textures/Estuary contact sheet.png",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/6. Photographs & Textures/Lisbon contact sheet.png",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/6. Photographs & Textures/Sarn Ridge contact sheet.png",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/6. Photographs & Textures/Seamless pixel textures.png",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/7. UI Kits/Device frames.svg",
+    "04 - Resources/1. 🛠️ Tools & Assets/3. 🎨 Design & Media Assets/7. UI Kits/Wireframe kit.svg",
+    "04 - Resources/2. 🗄️ Reference Library/3. 💼 Work & Study/6. Design Work/Exceptions Inbox wireframe kit.svg",
+    "04 - Resources/2. 🗄️ Reference Library/3. 💼 Work & Study/6. Design Work/Habit app screens, 2024.svg",
+    "04 - Resources/2. 🗄️ Reference Library/3. 💼 Work & Study/6. Design Work/Scorecard component sketches.svg",
+    "04 - Resources/2. 🗄️ Reference Library/5. 🎨 Recreation/1. Climbing/Chalk marks for a boulder sequence.svg",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Calm Operator Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Careful Climber Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Clear Explainer Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Daughter and Sister Who Turns Up Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Finisher Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Patient Saver Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Present Partner Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Productivity Machine Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Reader Who Keeps Notes Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Sceptical Statistician Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Archetype - The Steady Lifter Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - A finished small thing beats an unfinished big one Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - Asking is not the same as demanding Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - Being busy means being useful Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - I do not know what I think until I have written it Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - Money is saved in boring months Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - Most problems are structure, not people Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - My body is a slow system with long delays Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - My evenings are mine to spend on purpose Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - Numbers are an argument, not an answer Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - Rest does not have to be earned Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - The right system will fix my follow-through Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Belief - The tool is never the problem Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Bucket - A month in Lisbon Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Bucket - Climb at Sarn Ridge Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Bucket - Deadlift twice my bodyweight Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Bucket - Do one pull-up Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Bucket - Eat at Emil's own restaurant on opening night Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Bucket - Swim across the estuary at the August regatta Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Bucket - Take a sleeper train across Europe Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Bucket - Teach an evening class Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Bucket - Three weeks in Japan by train Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Bucket - Write a short book Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Amsterdam Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Averley Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Bologna Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Brannock Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Copenhagen Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Edinburgh Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Hamburg Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Lisbon Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Ljubljana Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Port Vellan Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Rotterdam Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Sintra Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/City - Toronto Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Companies - Business District.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Countries - Map Table.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Cities - Station Concourse.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Regions - Trail Camp.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Restaurants.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Venues.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Activities.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Activities Quay.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Culture.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Outdoors.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Sports.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Shops.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Workspaces.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Health.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Services.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Civic.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Establishments - Residences.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Country - Austria Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Country - Canada Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Country - Denmark Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Country - Germany Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Country - Italy Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Country - Japan Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Country - Netherlands Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Country - Portugal Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Country - Slovenia Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Country - United Kingdom Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Figures - Hall of Busts.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - Climb a 6B indoors and one route on real rock Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - Fill the sabbatical fund to 18,000 euros Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - Finish 16 books and keep notes on the ones that matter Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - Launch the Exceptions Inbox to every customer Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - Make the case for Group Product Manager Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - One unhurried day with family every month Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - Pass both statistics modules with 70 percent or more Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - Publish 24 issues of Slack in the System Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - Reach 2,500 newsletter subscribers Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - Read fifty books in a year Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Goal - Squat 85 kg and deadlift 115 kg Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Carrier Scorecards discovery Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Exceptions Inbox general availability Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Exceptions Inbox pilot with Kestrel Cargo Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - First outdoor climbing weekend at Sarn Ridge Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Home office in the spare room Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Lisbon in May Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Merge the Exceptions and Tracking roadmaps Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Pricing workshop for Brightwater Studio Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Promotion case for Group Product Manager Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Rebuild my notes system, attempt four Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Slack in the System - 2025 issues Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Statistics for Product Decisions Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Project - Three strength blocks Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Region - Harrow Downs Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Region - Julian Alps Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Region - Lake Bohinj Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Region - Saltby Sands Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Region - Sarn Ridge Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Region - Serra de Sintra Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Region - Tagus Estuary Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Region - Triglav National Park Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Region - Vell Estuary Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Region - Vell Valley Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Travel - Amsterdam product conference Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Travel - Bologna long weekend Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Travel - Christmas in Averley Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Travel - Copenhagen to see Noor Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Travel - Edinburgh with Noor and Sunniva Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Travel - Hamburg for the Freight Tech Forum Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Travel - Lisbon and Sintra in May Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Travel - Rotterdam customer visit Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Travel - Sarn Ridge climbing weekend Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Travel - Slovenia in late August Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Value - Candour Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Value - Craft Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Value - Efficiency Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Value - Enough Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Value - Finish Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Value - Independence Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Value - Kinship Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Value - Rest Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Value - Stay curious Banner.png",
+    "99 - Meta/4. Attachments/3. Sylvics Art/Banners/Value - Steadiness Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/As We May Think Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Choose Boring Technology Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Dancing with Systems Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Evergreen notes Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Leverage Points - Places to Intervene in a System Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Maker's Schedule, Manager's Schedule Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Managing Oneself Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Of Studies Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/On the Shortness of Life Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Politics and the English Language Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Reality has a surprising amount of detail Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Self-Reliance Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Speed matters Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/The Tail End Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/7. 📰 Articles/Why software projects take longer than you think Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/Continuous Discovery Habits Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/Four Thousand Weeks Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/How to Lie with Statistics Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/How to Live on 24 Hours a Day Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/How to Take Smart Notes Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/Inspired Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/Meditations Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/Moral Letters to Lucilius Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/On Writing Well Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/Salt, Fat, Acid, Heat Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/The Art of Statistics Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/The Autobiography of Benjamin Franklin Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/The Box Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/The Goal Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/The Principles of Psychology, chapter IV - Habit Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/The Psychology of Money Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/The Remains of the Day Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/Thinking in Systems Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/Thinking, Fast and Slow Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/Toyota Production System Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-01 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-01 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-02 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-02 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-04 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-04 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-04 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-05 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-06 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-07 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-08 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-09 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-11 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-12 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-13 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-16 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-18 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-19 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-21 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-24 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-25 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-26 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-26 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-27 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-29 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-30 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/01-January/2025-01-31 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-01 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-01 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-04 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-04 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-04 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-05 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-05 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-05 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-07 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-08 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-09 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-11 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-14 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-15 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-16 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-19 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-19 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-22 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-22 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-23 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/02-February/2025-02-25 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-03 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-04 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-05 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-11 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-13 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-14 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-14 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-15 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-17 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-24 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-25 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-26 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-28 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-29 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-29 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/03-March/2025-03-30 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-01 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-05 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-06 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-09 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-12 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-12 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-13 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-16 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-16 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-17 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-18 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-18 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-19 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-20 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-20 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-21 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-21 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-22 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-27 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/04-April/2025-04-27 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-02 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-05 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-10 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-17 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-17 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-17 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-18 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-18 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-18 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-18 - Picture 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-19 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-19 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-19 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-20 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-20 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-20 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-21 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-21 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-22 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-22 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-22 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-23 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-23 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-24 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-29 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-29 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-29 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-31 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/05-May/2025-05-31 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-05 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-06 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-07 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-08 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-09 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-09 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-14 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-19 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-20 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-20 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-21 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-21 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-24 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-26 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-28 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-28 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/06-June/2025-06-29 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-06 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-07 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-08 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-09 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-11 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-18 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-21 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-22 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-24 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-26 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-26 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-27 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-27 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-28 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-28 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-29 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/07-July/2025-07-30 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-01 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-02 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-09 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-10 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-15 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-16 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-16 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-17 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-20 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-23 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-23 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-24 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-24 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-24 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-25 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-25 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-25 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-26 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-26 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-27 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-27 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-27 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-27 - Picture 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-28 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-28 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-29 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-29 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-30 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/08-August/2025-08-31 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-05 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-06 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-07 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-07 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-08 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-09 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-11 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-12 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-13 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-16 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-20 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-20 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-20 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-20 - Picture 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-20 - Picture 5.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-21 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-21 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-21 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-21 - Picture 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-28 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/09-September/2025-09-29 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-02 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-04 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-07 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-07 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-07 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-08 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-08 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-09 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-09 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-11 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-12 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-13 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-14 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-15 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-17 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-18 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-18 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-20 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-21 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-24 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-25 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-27 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-30 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/10-October/2025-10-30 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-01 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-03 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-04 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-07 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-09 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-10 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-13 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-15 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-17 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-18 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-19 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-20 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-27 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-27 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/11-November/2025-11-29 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-06 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-06 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-08 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-10 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-13 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-14 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-17 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-19 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-20 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-22 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-23 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-23 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-24 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-24 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-24 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-25 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-25 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-25 - Picture 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-26 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-27 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-27 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-28 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-28 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-29 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-30 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-31 - Picture 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal/01 Daily/2025/12-December/2025-12-31 - Picture 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Back squat Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Back squat Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Barbell row Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Barbell row Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Bench press Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Bench press Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Bulgarian split squat Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Bulgarian split squat Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Dead bug Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Dead bug Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Deadlift Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Deadlift Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Face pull Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Face pull Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Farmer's carry Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Farmer's carry Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Finger extensor band opens Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Finger extensor band opens Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Front squat Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Front squat Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Goblet squat Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Goblet squat Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Hanging knee raise Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Hanging knee raise Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Hip thrust Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Hip thrust Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Incline dumbbell press Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Incline dumbbell press Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Kettlebell swing Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Kettlebell swing Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/No-hang finger curls Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/No-hang finger curls Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Overhead press Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Overhead press Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Pull-up Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Pull-up Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Push-up Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Push-up Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Romanian deadlift Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Exercises/Romanian deadlift Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Birthday dinner at Salt & Ember - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Birthday dinner at Salt & Ember - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Birthday dinner at Salt & Ember - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Building courtyard dinner - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Building courtyard dinner - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Building courtyard dinner - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Christmas Eve in Averley - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Christmas Eve in Averley - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Dinner club calendar - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Dinner club calendar - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Dinner club calendar - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Edith's birthday tea - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Edith's birthday tea - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/First-Friday board games - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/First-Friday board games - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/First-Friday board games - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Ines and Mateo's engagement lunch - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Ines and Mateo's engagement lunch - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Ines's birthday dinner - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Ines's birthday dinner - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Ines's birthday dinner - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Jonas's birthday weekend - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Jonas's birthday weekend - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Jonas's birthday weekend - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Noor's farewell party - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Noor's farewell party - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Seven years with Jonas - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Seven years with Jonas - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Seven years with Jonas - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Visit Noor in Copenhagen - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Visit Noor in Copenhagen - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/2. 🤝 Relationships & Social/Events Planned/Visit Noor in Copenhagen - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Balcony planters - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Balcony planters - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Balcony planters - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Blackout blind in the bedroom - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Blackout blind in the bedroom - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Blackout blind in the bedroom - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Draught-proof the windows - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Draught-proof the windows - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Draught-proof the windows - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Home office in the spare room - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Kitchen pegboard - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Kitchen pegboard - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Reading corner lamp and chair - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Reading corner lamp and chair - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Reading corner lamp and chair - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Repaint the hallway - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Repaint the hallway - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Under-bed storage for the boxes - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Under-bed storage for the boxes - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Under-bed storage for the boxes - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Wall mount for the bikes - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Window shelf for the cat - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Window shelf for the cat - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/5. 🏡 Home & Environment/3. Maintenance & Operations/Improvement Projects/Window shelf for the cat - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Edith's flat - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Edith's flat - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Edith's flat - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Lindgate flat - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Lindgate flat - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Lindgate flat - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Northbank - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Northbank - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Northbank - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Tanner's Row - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Tanner's Row - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Tanner's Row - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/College Road - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/College Road - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/College Road - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Weir Lane - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Weir Lane - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Ines's flat - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Ines's flat - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Jonas's flat - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Jonas's flat - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Lantern Row - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Lantern Row - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Theo's house - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Theo's house - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Amsterdam - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Amsterdam - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Amsterdam - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Austria - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Austria - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Averley - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Averley - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Averley - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Bologna - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Bologna - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Bologna - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Brannock - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Brannock - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Brannock - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Canada - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Canada - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Canada - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Copenhagen - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Copenhagen - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Copenhagen - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Denmark - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Denmark - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Denmark - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Edinburgh - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Edinburgh - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Edinburgh - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Germany - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Germany - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Hamburg - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Hamburg - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Hamburg - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Harrow Downs - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Harrow Downs - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Harrow Downs - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Italy - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Italy - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Italy - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/02 - Planning/4. 🌌 Latent/3. ⭐ Bucket List/Japan - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/02 - Planning/4. 🌌 Latent/3. ⭐ Bucket List/Japan - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/02 - Planning/4. 🌌 Latent/3. ⭐ Bucket List/Japan - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Julian Alps - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Julian Alps - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Julian Alps - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Lake Bohinj - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Lake Bohinj - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Lake Bohinj - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Lisbon - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Lisbon - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Lisbon - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Ljubljana - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Ljubljana - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Ljubljana - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Netherlands - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Netherlands - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Port Vellan - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Port Vellan - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Portugal - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Portugal - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Rotterdam - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Rotterdam - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Rotterdam - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Saltby Sands - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Saltby Sands - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Sarn Ridge - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Sarn Ridge - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Sarn Ridge - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Serra de Sintra - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Serra de Sintra - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Serra de Sintra - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Sintra - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Sintra - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Sintra - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Slovenia - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Slovenia - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/Slovenia - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Tagus Estuary - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Tagus Estuary - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Tagus Estuary - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Toronto - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Toronto - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/2. 🏙️ Cities & Metros/Toronto - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Triglav - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/United Kingdom - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/United Kingdom - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/1. 🌍 Countries & Territories/United Kingdom - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Vell Estuary - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Vell Estuary - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Vell Estuary - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Vell Valley - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Vell Valley - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Vell Valley - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Alfama rooftop flat - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Alfama rooftop flat - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Alfama rooftop flat - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Amsterdam hotel - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Amsterdam hotel - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Amsterdam hotel - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bohinj guesthouse - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bohinj guesthouse - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bohinj guesthouse - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bologna room - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bologna room - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bologna room - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Edinburgh flat - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Edinburgh flat - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Edinburgh flat - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Hamburg hotel - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Hamburg hotel - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Hamburg hotel - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Ljubljana flat - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Ljubljana flat - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Ljubljana flat - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Copenhagen room - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Copenhagen room - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Copenhagen room - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Rotterdam hotel - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Rotterdam hotel - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Sarn Ridge hut - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Sarn Ridge hut - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Sarn Ridge hut - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Amsterdam product conference - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Amsterdam product conference - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Amsterdam product conference - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Amsterdam product conference - Photo 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Bologna long weekend - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Bologna long weekend - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Bologna long weekend - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Christmas in Averley - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Christmas in Averley - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Christmas in Averley - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Christmas in Averley - Photo 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Copenhagen to see Noor - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Copenhagen to see Noor - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Copenhagen to see Noor - Photo 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Edinburgh with Noor and Sunniva - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Edinburgh with Noor and Sunniva - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Edinburgh with Noor and Sunniva - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Edinburgh with Noor and Sunniva - Photo 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Hamburg for the Freight Tech Forum - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Hamburg for the Freight Tech Forum - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Hamburg for the Freight Tech Forum - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Lisbon and Sintra in May - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Lisbon and Sintra in May - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Lisbon and Sintra in May - Photo 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Rotterdam customer visit - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Rotterdam customer visit - Photo 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Sarn Ridge climbing weekend - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Sarn Ridge climbing weekend - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Sarn Ridge climbing weekend - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Sarn Ridge climbing weekend - Photo 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Slovenia in late August - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Slovenia in late August - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/1. Travels/Slovenia in late August - Photo 4.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Health Protocols/Deload week rules Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Health Protocols/Desk breaks on home days Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Health Protocols/Exam week routine Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Health Protocols/Finger pulley rehabilitation Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Health Protocols/Heat-wave routine Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Health Protocols/Morning light walk Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Health Protocols/Return to crimping Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Health Protocols/Sleep wind-down Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Health Protocols/Travel day routine Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Health Protocols/What I do when I have a cold Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/35 mm film camera Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/Bike panniers Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/Binoculars, 8x32 Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Active Hobbies/Birdwatching on the estuary Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Active Hobbies/Board games Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Active Hobbies/Bouldering Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/Chalk bag Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Active Hobbies/Chess with Jonas Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/Climbing shoes Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Active Hobbies/Cooking Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Active Hobbies/Cycling Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Active Hobbies/Film photography Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/Goggles and cap Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Active Hobbies/Lido swimming Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/Lifting belt Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/Lifting shoes Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/Lifting straps Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/Loading pin and plates Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Active Hobbies/Reading fiction Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/Shared crash pad Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Active Hobbies/Sketching Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas/7. 🎨 Recreation/1. 🪁 Hobbies/Gear/The co-operative game nobody has won Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Basmati rice Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Basmati rice Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Carrots Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Carrots Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Chicken thighs Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Chicken thighs Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Chickpeas Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Chickpeas Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Eggs Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Eggs Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Feta Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Feta Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Frozen berries Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Frozen berries Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Garlic Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Garlic Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Leeks Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Leeks Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Lemon Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Lemon Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Onion Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Onion Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Plain yoghurt Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Plain yoghurt Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Potatoes Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Potatoes Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Red lentils Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Red lentils Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Rolled oats Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Rolled oats Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Rye bread Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Rye bread Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Salmon fillet Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Salmon fillet Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Short pasta Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Short pasta Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Spinach Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Spinach Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Tinned tomatoes Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/Tinned tomatoes Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/White beans Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/White beans Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 1 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 10 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 2 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 3 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 4 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 5 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 6 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 7 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 8 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 9 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 11 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 12 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 13 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 14 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 15 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 16 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 17 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 18 - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/12 Angry Men Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/Babette's Feast Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/Free Solo Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/Jiro Dreams of Sushi Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/Moneyball Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/Paterson Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/Perfect Days Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/Severance Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/Tampopo Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/The Bear Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/The Dawn Wall Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/2. 🍿 Movies & Shows/The General Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Canopy Light Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Cello Suites Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Embers Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/First Frost Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Forest Floor Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Gnossiennes Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Goldberg Variations Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Gymnopédies Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Moss and Stone Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Night Rain on Glass Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Nocturnes, Op. 9 Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Piano Sonata No. 14, Moonlight Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Slow River Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Spiegel im Spiegel Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Suite bergamasque Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Symphony No. 7 Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/The Four Seasons Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/The Köln Concert Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/The Well-Tempered Clavier, Book I Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Wind over the Ridge Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Sylvics Ambient - 01 Forest Floor.mp3",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Sylvics Ambient - 02 Night Rain on Glass.mp3",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Sylvics Ambient - 03 Canopy Light.mp3",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Sylvics Ambient - 05 First Frost.mp3",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/1. 🎵 Music & Audio/Sylvics Ambient - 08 Embers.mp3",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/Fennick Library extends evening hours Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/First images from the Vera C. Rubin Observatory Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/Greywater terminal trials automated gate checks Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/Heat closes Estuary Lido early for a week Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/Partial solar eclipse on 29 March 2025 Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/Saltmarket Hall roof repair finished Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/Total lunar eclipse on 14 March 2025 Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/Total lunar eclipse on 7 September 2025 Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/Trade press - carriers publish on-time data for the first time Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/Tram line 4 extension opens to Marsh End Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/A Behavioral Model of Rational Choice.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/How are habits formed - Modelling habit formation in the real world.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/Industrial Dynamics - A Major Breakthrough for Decision Makers.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/Information Distortion in a Supply Chain - The Bullwhip Effect.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/Judgment under Uncertainty - Heuristics and Biases.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/Memory - A Contribution to Experimental Psychology.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/On the Mode of Communication of Cholera.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/Prospect Theory - An Analysis of Decision under Risk.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/The ASA Statement on p-Values.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/The Magical Number Seven, Plus or Minus Two.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/The Strength of Weak Ties.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/Why Most Published Research Findings Are False.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/99 Percent Invisible Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/Cautionary Tales Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/Containers Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/EconTalk Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/Freakonomics Radio Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/Hidden Brain Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/In Our Time Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/Lenny's Podcast Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/More or Less Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/Odd Lots Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/Philosophize This Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/The Knowledge Project Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Agnes's beef and barley stew - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Agnes's beef and barley stew - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Agnes's beef and barley stew Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Agnes's beef and barley stew Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Bean chilli - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Bean chilli - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Bean chilli Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Bean chilli Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Braised leeks with white beans - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Braised leeks with white beans - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Braised leeks with white beans Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Braised leeks with white beans Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Buckwheat with mushrooms and a fried egg - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Buckwheat with mushrooms and a fried egg - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Buckwheat with mushrooms and a fried egg Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Buckwheat with mushrooms and a fried egg Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Carrot and chickpea salad - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Carrot and chickpea salad - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Carrot and chickpea salad Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Carrot and chickpea salad Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Chicken thigh tray bake - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Chicken thigh tray bake - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Chicken thigh tray bake Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Chicken thigh tray bake Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Grilled sardines with lemon - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Grilled sardines with lemon - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Grilled sardines with lemon Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Grilled sardines with lemon Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Oat bars for the climbing bag - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Oat bars for the climbing bag - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Oat bars for the climbing bag Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Oat bars for the climbing bag Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Overnight oats with yoghurt - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Overnight oats with yoghurt - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Overnight oats with yoghurt Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Overnight oats with yoghurt Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Pasta with chickpeas - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Pasta with chickpeas - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Pasta with chickpeas Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Pasta with chickpeas Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Pierogi, the Wilk way - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Pierogi, the Wilk way - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Pierogi, the Wilk way Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Pierogi, the Wilk way Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Red lentil dal - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Red lentil dal - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Red lentil dal Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Red lentil dal Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Roast chicken, salted the day before - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Roast chicken, salted the day before - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Roast chicken, salted the day before Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Roast chicken, salted the day before Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Salmon, rice and greens - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Salmon, rice and greens - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Salmon, rice and greens Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Salmon, rice and greens Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Saturday market soup - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Saturday market soup - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Saturday market soup Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Saturday market soup Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Shakshuka - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Shakshuka - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Shakshuka Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Shakshuka Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Soft eggs on rye - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Soft eggs on rye - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Soft eggs on rye Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Soft eggs on rye Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Spinach and feta omelette - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Spinach and feta omelette - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Spinach and feta omelette Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Spinach and feta omelette Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Weeknight ramen - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Weeknight ramen - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Weeknight ramen Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Weeknight ramen Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Yoghurt, berries and oats - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Yoghurt, berries and oats - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Yoghurt, berries and oats Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Recipes/Yoghurt, berries and oats Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 1 - Lower A, squat day Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 1 - Lower A, squat day Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 1 - Lower B, deadlift day Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 1 - Lower B, deadlift day Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 1 - Upper, press and pull Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 1 - Upper, press and pull Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 2 - Front squat day Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 2 - Front squat day Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 2 - Hinge day with straps Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 2 - Hinge day with straps Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 2 - Press day, no hanging Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 2 - Press day, no hanging Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 3 - Bench and pull Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 3 - Bench and pull Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 3 - Deadlift day Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 3 - Deadlift day Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 3 - Squat day Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Block 3 - Squat day Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Deload week Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Deload week Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Finger rehabilitation, ten minutes Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Finger rehabilitation, ten minutes Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Friday conditioning Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Friday conditioning Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Hotel room session Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Hotel room session Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Saturday bouldering - project session Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Saturday bouldering - project session Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Saturday bouldering - slabs and open hands Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Saturday bouldering - slabs and open hands Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Saturday bouldering - volume Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Saturday bouldering - volume Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Summer A - full body Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Summer A - full body Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Summer B - full body Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Summer B - full body Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Ten-minute mobility Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Ten-minute mobility Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Testing week Banner.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Workout Routines/Testing week Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Supplements/Coffee, counted Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Supplements/Creatine Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Supplements/Electrolyte tablets Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Supplements/Iron Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Supplements/Magnesium Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Supplements/Multivitamin Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Supplements/Omega-3 Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Supplements/Vitamin D Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Supplements/Whey protein Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Supplements/Zinc lozenges Cover.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/Bayes theorem, the geometry of changing beliefs Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/How to Speak Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/If Russ Ackoff had given a TED Talk Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/Inside the mind of a master procrastinator Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/Inventing on Principle Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/Is Most Published Research Wrong Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/Simple Made Easy Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/The Mother of All Demos Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/The best stats you've ever seen Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/The clues to a great story Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/Why you should define your fears instead of your goals Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/You and Your Research Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/3. 📱 Short Form/Statistics in a minute Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/3. 📱 Short Form/Climbing technique Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/3. 📱 Short Form/Kitchen skills Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/3. 📱 Short Form/Writing craft Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/3. 📱 Short Form/Strength basics Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/4. ⏱️ News & Current Info/Tram line 4 to run all night on Saturdays from January Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/5. 🎬 Videos/Grace Hopper explains the nanosecond Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/6. 🎙️ Podcasts/Planet Money Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/8. 📚 Books/The Mythical Man-Month Cover.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/10. 🔬 Research & Studies/A Proof for the Queuing Formula L = λW.jpg",
+    "99 - Meta/4. Attachments/2. My Files/02 - Planning/1. ⚖️ Alignment/Vision Board/Absolutely shredded.png",
+    "99 - Meta/4. Attachments/2. My Files/02 - Planning/1. ⚖️ Alignment/Vision Board/Bestseller.png",
+    "99 - Meta/4. Attachments/2. My Files/02 - Planning/1. ⚖️ Alignment/Vision Board/Lisbon by convertible.png",
+    "99 - Meta/4. Attachments/2. My Files/02 - Planning/1. ⚖️ Alignment/Vision Board/Private island.png",
+    "99 - Meta/4. Attachments/2. My Files/02 - Planning/1. ⚖️ Alignment/Vision Board/The 18000 pool.png",
+    "99 - Meta/4. Attachments/2. My Files/02 - Planning/1. ⚖️ Alignment/Vision Board/The sleeper train.png",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/1. 🗺️ Regions & Cities/3. 🏞️ Regions & Natural Wonders/Triglav National Park - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Edith's flat on the second floor - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Edith's flat on the second floor - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Edith's flat on the second floor - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat on Lindgate Street - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat on Lindgate Street - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat on Lindgate Street - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat viewed in Northbank - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat viewed in Northbank - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat viewed in Northbank - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat viewed on Tanner's Row - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat viewed on Tanner's Row - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat viewed on Tanner's Row - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat-share on College Road - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat-share on College Road - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Flat-share on College Road - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/House on Weir Lane - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/House on Weir Lane - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Ines and Mateo's flat - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Ines and Mateo's flat - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Jonas's old flat above the bakery - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Jonas's old flat above the bakery - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Noor's flat on Lantern Row - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Noor's flat on Lantern Row - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Theo and Marisol's house - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/2. 🏢 Establishments & Locals/12. Residences & Real Estate/Theo and Marisol's house - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Amsterdam conference hotel - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Amsterdam conference hotel - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Amsterdam conference hotel - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bohinj lakeside guesthouse - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bohinj lakeside guesthouse - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bohinj lakeside guesthouse - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bologna room near the two towers - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bologna room near the two towers - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Bologna room near the two towers - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Edinburgh three-bed flat - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Edinburgh three-bed flat - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Edinburgh three-bed flat - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Hamburg conference hotel - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Hamburg conference hotel - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Hamburg conference hotel - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Ljubljana old-town apartment - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Ljubljana old-town apartment - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Ljubljana old-town apartment - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Noor's spare room in Copenhagen - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Noor's spare room in Copenhagen - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Noor's spare room in Copenhagen - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Rotterdam harbour hotel - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Rotterdam harbour hotel - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Sarn Ridge climbers' hut - Photo 1.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Sarn Ridge climbers' hut - Photo 2.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/3. 🌐 Entities/3. 🌍 Geographies & Places/3. ✈️ Travel & Logistics/2. Accommodations & Lodging/Sarn Ridge climbers' hut - Photo 3.jpg",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 1 - What a sample can tell you - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 10 - Power, sample size and stopping early - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 2 - Describing data without lying - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 3 - Probability and base rates - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 4 - Conditional probability - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 5 - Sampling distributions - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 6 - Confidence intervals - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 7 - Comparing two groups - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 8 - Hypothesis tests and what p means - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I/🎓 Lecture 9 - A-B tests and their traps - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 11 - Regression to the mean - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 12 - Fitting a line - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 13 - Confounding and what regression cannot tell you - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 14 - Updating beliefs with Bayes - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 15 - Priors in practice - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 16 - Forecasting and its intervals - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 17 - Small samples and shrinkage - Handout.pdf",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II/🎓 Lecture 18 - Causal questions with observational data - Handout.pdf"
+  ],
+  "folders": [
+    "07 - Journal/01 Daily/2025",
+    "07 - Journal/02 Weekly/2025",
+    "07 - Journal/02 Weekly/2026",
+    "07 - Journal/03 Monthly/2025",
+    "07 - Journal/04 Quarterly/2025",
+    "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Introduction to Probability",
+    "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Introduction to System Dynamics",
+    "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Justice",
+    "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Learning How to Learn",
+    "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistical Rethinking",
+    "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics 110 - Probability",
+    "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics and Probability",
+    "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions I",
+    "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/Statistics for Product Decisions II",
+    "04 - Resources/5. 📚 Sources/9. 🎓 Courses & Lectures/The Science of Well-Being",
+    "99 - Meta/4. Attachments/2. My Files/02 - Planning",
+    "99 - Meta/4. Attachments/2. My Files/03 - Areas",
+    "99 - Meta/4. Attachments/2. My Files/04 - Resources",
+    "99 - Meta/4. Attachments/2. My Files/07 - Journal"
+  ],
+  "exampleToday": "2025-12-31",
+  "exampleOwner": "Mira",
+  "resets": [
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/7. Finance Settings.md",
+      "key": "Bank Accounts",
+      "example": [
+        "Harbour Mutual current",
+        "Harbour Mutual joint",
+        "Kittiwake sabbatical fund",
+        "Kittiwake buffer",
+        "Cash"
+      ],
+      "label": "bank accounts",
+      "to": [
+        "Main account",
+        "Cash"
+      ]
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/7. Finance Settings.md",
+      "key": [
+        "Category Colors",
+        "Harbour Mutual current"
+      ],
+      "example": "#2563eb",
+      "label": "bank accounts"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
+      "key": "Harbour Mutual current",
+      "example": 16850,
+      "label": "account balances"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/7. Finance Settings.md",
+      "key": [
+        "Category Colors",
+        "Harbour Mutual joint"
+      ],
+      "example": "#818cf8",
+      "label": "bank accounts"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
+      "key": "Harbour Mutual joint",
+      "example": 610,
+      "label": "account balances"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/7. Finance Settings.md",
+      "key": [
+        "Category Colors",
+        "Kittiwake sabbatical fund"
+      ],
+      "example": "#0d9488",
+      "label": "bank accounts"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/7. Finance Settings.md",
+      "key": [
+        "Category Icons",
+        "Kittiwake sabbatical fund"
+      ],
+      "example": "⛵",
+      "label": "bank accounts"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
+      "key": "Kittiwake sabbatical fund",
+      "example": 18350,
+      "label": "account balances"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/7. Finance Settings.md",
+      "key": [
+        "Category Colors",
+        "Kittiwake buffer"
+      ],
+      "example": "#6366f1",
+      "label": "bank accounts"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
+      "key": "Kittiwake buffer",
+      "example": 950,
+      "label": "account balances"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/7. Finance Settings.md",
+      "key": [
+        "Category Colors",
+        "Cash"
+      ],
+      "example": "#94a3b8",
+      "label": "bank accounts"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
+      "key": "Cash",
+      "example": 40,
+      "label": "account balances"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/7. Finance Settings.md",
+      "key": "Category Budgets",
+      "example": {
+        "Rent": 720,
+        "Utilities": 120,
+        "Groceries": 330,
+        "Eating out": 110,
+        "Transport": 48,
+        "Health & Fitness": 150,
+        "Subscriptions": 75,
+        "Insurance": 15,
+        "Education": 0,
+        "Home": 30,
+        "Travel": 0,
+        "Gifts": 30,
+        "Giving": 30,
+        "Pet": 30,
+        "Shopping": 40,
+        "Investments": 250,
+        "Savings": 150
+      },
+      "label": "monthly budgets",
+      "to": {}
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/3. Academics/2. Timetable.md",
+      "key": "Autumn 2025_Tuesday",
+      "example": [
+        "[[00. Statistics for Product Decisions II Hub|18:30 - 21:00]]"
+      ],
+      "label": "timetable"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/3. Academics/2. Timetable.md",
+      "key": "Semesters",
+      "example": [
+        "Spring 2025",
+        "Autumn 2025",
+        "Spring 2026"
+      ],
+      "label": "timetable"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/3. Academics/2. Timetable.md",
+      "key": "Current_Semester",
+      "example": "Autumn 2025",
+      "label": "timetable"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/0. Career Masterpage.md",
+      "key": "Identity",
+      "example": "A product manager who finishes",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/0. Career Masterpage.md",
+      "key": "Standard",
+      "example": "Explain a system plainly enough that someone can change one thing on Monday.",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/0. Finances Masterpage.md",
+      "key": "Identity",
+      "example": "A saver with one purpose",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/0. Finances Masterpage.md",
+      "key": "Standard",
+      "example": "Building a door, not a pile: money is saved in boring months.",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/0. Home Masterpage.md",
+      "key": "Identity",
+      "example": "A rented flat, kept finished",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/0. Home Masterpage.md",
+      "key": "Standard",
+      "example": "I do not need more room. I need the room I have to stay finished.",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/6. 📈 Personal Growth/0. Growth Masterpage.md",
+      "key": "Identity",
+      "example": "A learner who finishes small things",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/6. 📈 Personal Growth/0. Growth Masterpage.md",
+      "key": "Standard",
+      "example": "A finished small thing beats an unfinished big one.",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/7. 🎨 Recreation/0. Recreation Masterpage.md",
+      "key": "Identity",
+      "example": "A climber for decades, not for a grade",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/7. 🎨 Recreation/0. Recreation Masterpage.md",
+      "key": "Standard",
+      "example": "Saturdays on the wall, holidays with the laptop at home, and the market left untracked.",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/8. 🧘 Spirituality & Meaning/0. Spirituality Masterpage.md",
+      "key": "Identity",
+      "example": "No religion, a few practices",
+      "label": "life area line"
+    },
+    {
+      "path": "03 - Areas/8. 🧘 Spirituality & Meaning/0. Spirituality Masterpage.md",
+      "key": "Standard",
+      "example": "Stopping when the thing is finished, not when I am.",
+      "label": "life area line"
+    },
+    {
+      "path": "00 - Atlas/2. 📊 Analytics/00. Analytics Masterpage.md",
+      "key": "targets",
+      "example": {
+        "sleep": 7.5,
+        "energy": 70,
+        "rating": 7,
+        "habitRate": 80,
+        "alignment": 75,
+        "protein": 40
+      },
+      "label": "analytics targets"
+    },
+    {
+      "path": "00 - Atlas/4. 🧰 Tools/03. Shopping List.md",
+      "key": "sylvics_shopping_hub",
+      "example": {
+        "checkedItems": {}
+      },
+      "label": "example value"
+    },
+    {
+      "path": "00 - Atlas/1. ☀️ The Daily Loop/01. North Star.md",
+      "key": "vision_board",
+      "example": [
+        "99 - Meta/4. Attachments/3. Sylvics Art/Journal/Monthly Notes/MonthlyBanner1.gif",
+        "99 - Meta/4. Attachments/3. Sylvics Art/Journal/Quarterly Notes/QuarterlyBanner3.gif"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "02 - Planning/4. 🌌 Latent/1. 🔍 Ideas & Explorations/🔍 0. Ideas Masterpage.md",
+      "key": "Brainstorming",
+      "example": "\"\"",
+      "label": "example value"
+    },
+    {
+      "path": "02 - Planning/4. 🌌 Latent/1. 🔍 Ideas & Explorations/🔍 0. Ideas Masterpage.md",
+      "key": "Idea",
+      "example": "\"\"",
+      "label": "example value"
+    },
+    {
+      "path": "02 - Planning/4. 🌌 Latent/1. 🔍 Ideas & Explorations/🔍 0. Ideas Masterpage.md",
+      "key": "Inspiration",
+      "example": "\"\"",
+      "label": "example value"
+    },
+    {
+      "path": "02 - Planning/4. 🌌 Latent/1. 🔍 Ideas & Explorations/🔍 0. Ideas Masterpage.md",
+      "key": "Next_steps",
+      "example": "\"\"",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/3. Academics/2. Timetable.md",
+      "key": "Spring 2025_Tuesday",
+      "example": [
+        "[[00. Statistics for Product Decisions I Hub|18:30 - 21:00]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/3. Academics/1. Courses.md",
+      "key": "Semesters",
+      "example": [
+        "Spring 2025",
+        "Autumn 2025",
+        "Spring 2026"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/3. Academics/1. Courses.md",
+      "key": "Current_Semester",
+      "example": "All phases",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/1. Content Strategy.md",
+      "key": "Content_Goals",
+      "example": [
+        "[[🎯 Publish 24 issues of Slack in the System]]",
+        "[[🎯 Reach 2,500 newsletter subscribers]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/1. Content Strategy.md",
+      "key": "Value_Proposition",
+      "example": "**[[📂 Slack in the System - 2025 issues|Slack in the System]]**: one idea from systems thinking or statistics, made usable at work on a Thursday morning.\n\nAbout 900 words a fortnight: one idea, one story from work with the names removed, one real question at the end. The letter stays free and stays whole. [[🔍 A paid tier for the newsletter]] waits until after the subscriber goal.",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/1. Content Strategy.md",
+      "key": "Brand_Archetype",
+      "example": "[[🎭 The Clear Explainer]]: *I make a hard thing plain without making it false.*\n\nOff limits: jargon as armour; explaining the same point twice because I am unsure of it; a diagram that needs me in the room; making a thing sound more certain than it is so that it lands better.",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/1. Content Strategy.md",
+      "key": "Tone_And_Voice",
+      "example": "- Plain words, first person, one idea at a time.\n- The example from Tuesday, not the general case.\n- A number comes with its interval, or at least the word *about* ([[📝 Issue 50 - An interval is a kindness|issue 50]]).\n- Cut the first paragraph without mourning it.\n- Simplifying is allowed. Lying by omission is not.",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/1. Content Strategy.md",
+      "key": "Target_Audiences",
+      "example": "- **Product managers** who own a roadmap and a backlog, and wonder why neither gets shorter.\n- **People who build software for operations**: logistics, dispatch, support queues. They reply with real queues.\n- **Anyone who gives another person a date, a forecast or a percentage.**\n\nWritten for the one reader I have in mind, not for the subscriber count.",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/1. Content Strategy.md",
+      "key": "Content_Pillars",
+      "example": "- 🎓 **Education**: one tool from systems thinking or statistics, with round numbers. Stocks and flows, base rates, intervals.\n- 🗣️ **Opinion**: a claim about how product work goes wrong, said plainly enough to be argued with.\n- 💡 **Industry Insight**: what operations and freight software teach. Exceptions, queues, the view from a conference.\n- 🚀 **Personal Brand**: my own year in the open. The fortnight I did not write, what I got wrong, the count at the end.",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/1. Content Strategy.md",
+      "key": "Platforms_Formats",
+      "example": "- 📰 **Newsletter**: every second Thursday at 07:30, scheduled on the Wednesday night. About 900 words, drafted with [[🧭 Newsletter issue from three notes]].\n- 🖋️ **Guest essays**, when someone asks and the outline already exists: *The Product Ledger*, September.\n- 🎤 **Talks**: the Freight Tech Forum, October. One note, said three ways.\n- The own-domain question was answered no and closed before it was priced.",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/3. 💼 Business & Career/2. Content Creation/1. Content Strategy.md",
+      "key": "Content_Rules",
+      "example": "- [[Noor Haddad]] reads every draft before it goes: one cut, one question, one line she liked.\n- One sponsored slot at most: forty words, written by me, labelled, after the essay and never inside it. Nothing I would not use myself ([[🤝 Lumen Roadmaps - newsletter sponsorship|Lumen]], [[🤝 Tern Analytics - newsletter sponsorship|Tern]]).\n- A missed issue is said, not made up. Issue 44 did.\n- When a draft gets hard, the urge to rebuild the platform, the archive or the domain goes on the itch list, not into the week.",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "wifi_main_ssid",
+      "example": "Lindgate-3F",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "wifi_main_pass",
+      "example": "pallet-on-the-radiator-54",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "wifi_guest_ssid",
+      "example": "Lindgate-Guest",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "wifi_guest_pass",
+      "example": "fifty-four-stairs",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "router_ip",
+      "example": "192.168.1.1",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "isp_contact",
+      "example": "Building fibre provider. Fault line on the sticker under the router",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "spare_key_location",
+      "example": "With Edith on the second floor. Hers is on our hook, red tag.",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "water_shutoff",
+      "example": "Under the kitchen sink, blue lever: a quarter turn closes it",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "gas_shutoff",
+      "example": "Yellow lever on the pipe below the boiler, bathroom",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "fuse_box",
+      "example": "Hall cupboard, above the coats. Our meter: ground floor, the third one",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "fire_extinguisher",
+      "example": "Kitchen, behind the door, with the fire blanket",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "contact_police_non_emergency",
+      "example": "Fennick police station · 0410 555 210",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "contact_fire_non_emergency",
+      "example": "Port Vellan fire service · 0410 555 300",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "custom_cards",
+      "example": [
+        {
+          "title": "The building",
+          "icon": "🏢",
+          "color": "#10b981",
+          "items": [
+            {
+              "label": "Neighbour below, second floor",
+              "value": "[[Edith Brouwer]]",
+              "type": "contact"
+            },
+            {
+              "label": "Landlord",
+              "value": "By e-mail only. A reply within a week, usually on a Sunday.",
+              "type": "standard"
+            },
+            {
+              "label": "Meter cupboard",
+              "value": "Ground floor, left of the stairs. Ours is the third meter.",
+              "type": "standard"
+            },
+            {
+              "label": "Stairwell light",
+              "value": "On a timer that gives you two floors of the three",
+              "type": "standard"
+            }
+          ]
+        },
+        {
+          "title": "The cat, when we are away",
+          "icon": "🐈",
+          "color": "#f472b6",
+          "items": [
+            {
+              "label": "Who feeds her",
+              "value": "[[Edith Brouwer]]",
+              "type": "contact"
+            },
+            {
+              "label": "Vet",
+              "value": "[[🏥 Marsh End Veterinary Practice]]",
+              "type": "contact"
+            },
+            {
+              "label": "Food",
+              "value": "Soft pouches since the teeth came out in April",
+              "type": "standard"
+            },
+            {
+              "label": "Where she sleeps",
+              "value": "On the radiator, or the kitchen window shelf",
+              "type": "standard"
+            }
+          ]
+        }
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "base_extra",
+      "example": {
+        "Security & Access": [
+          {
+            "label": "Street door",
+            "value": "Sticks in wet weather. Lift the handle, then push.",
+            "type": "standard"
+          },
+          {
+            "label": "Bike store",
+            "value": "In the yard, green door, key on the blue ring",
+            "type": "standard"
+          },
+          {
+            "label": "Who has a key",
+            "value": "Jonas and me; the spare with Edith; Henrik keeps one and asks before using it",
+            "type": "standard"
+          },
+          {
+            "label": "Post box",
+            "value": "Hall downstairs, box 3F. The small key on the blue ring",
+            "type": "standard"
+          }
+        ],
+        "Infrastructure Protocols": [
+          {
+            "label": "Smoke alarms",
+            "value": "Hall and outside the bedroom. Batteries changed 26 Oct 2025",
+            "type": "standard"
+          },
+          {
+            "label": "Radiator valves",
+            "value": "Turn each one fully both ways, first weekend of October",
+            "type": "standard"
+          }
+        ],
+        "Emergency Contacts": [
+          {
+            "label": "Repairs: heating, pipes, windows",
+            "value": "[[Henrik Solvang]]",
+            "type": "contact"
+          },
+          {
+            "label": "GP",
+            "value": "[[Miriam Weiss]]",
+            "type": "contact"
+          }
+        ]
+      },
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/3. Real Estate Protocol.md",
+      "key": "Home",
+      "example": "[[🏡 Flat on Lindgate Street]]",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/3. Real Estate Protocol.md",
+      "key": "Home_Status",
+      "example": "Renting",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/3. Real Estate Protocol.md",
+      "key": "Home_Since",
+      "example": "2021-07-01",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/3. Real Estate Protocol.md",
+      "key": "Rent_Bill",
+      "example": "[[🧾 Rent]]",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/3. Real Estate Protocol.md",
+      "key": "Lease",
+      "example": "[[Tenancy agreement summary]]",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/3. Real Estate Protocol.md",
+      "key": "Decision",
+      "example": "[[❓ Buy a flat with Jonas or keep renting]]",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
+      "key": "Private pension",
+      "example": 14600,
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
+      "key": "Rent deposit",
+      "example": 1440,
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
+      "key": "Laptop",
+      "example": 900,
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
+      "key": "City bike",
+      "example": 120,
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/1. Live Account Balances.md",
+      "key": "Checked_On",
+      "example": {
+        "Harbour Mutual current": "2025-12-31",
+        "Harbour Mutual joint": "2025-12-31",
+        "Kittiwake sabbatical fund": "2025-12-31",
+        "Kittiwake buffer": "2025-12-31",
+        "Cash": "2025-12-31",
+        "Private pension": "2025-12-31",
+        "Rent deposit": "2025-12-31",
+        "Laptop": "2025-12-31",
+        "City bike": "2025-12-31"
+      },
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/7. Finance Settings.md",
+      "key": "Illiquid Properties",
+      "example": [
+        "Private pension",
+        "Rent deposit",
+        "Laptop",
+        "City bike"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/5. Crypto & Web3 Protocol.md",
+      "key": "Shares_Status",
+      "example": "Not planned",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/5. Crypto & Web3 Protocol.md",
+      "key": "Shares_Why",
+      "example": "None held; the sabbatical fund comes first.",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/5. Crypto & Web3 Protocol.md",
+      "key": "Shares_Note",
+      "example": "[[💎 I fear a loss more than I want the same gain]]",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/4. Stocks & Equities Protocol.md",
+      "key": "Held_In",
+      "example": [
+        "Private pension"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/4. Stocks & Equities Protocol.md",
+      "key": "Shares_Status",
+      "example": "Not yet",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/4. Stocks & Equities Protocol.md",
+      "key": "Shares_Why",
+      "example": "The sabbatical fund comes first.",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/1. Nutrition/4. Nutrition Analytics.md",
+      "key": "Target_Protein",
+      "example": 110,
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/1. Nutrition/2. Meal Plan & Groceries.md",
+      "key": "sylvics_meal_plan",
+      "example": {
+        "plannedMeals": {
+          "Monday_Breakfast": [
+            "🥘 Overnight oats with yoghurt"
+          ],
+          "Monday_Lunch": [
+            "🥘 Spinach and feta omelette"
+          ],
+          "Monday_Dinner": [
+            "🥘 Buckwheat with mushrooms and a fried egg"
+          ],
+          "Tuesday_Breakfast": [
+            "🥘 Soft eggs on rye"
+          ],
+          "Tuesday_Lunch": [
+            "🥘 Spinach and feta omelette"
+          ],
+          "Tuesday_Dinner": [
+            "🥘 Pasta with chickpeas"
+          ],
+          "Wednesday_Breakfast": [
+            "🥘 Overnight oats with yoghurt"
+          ],
+          "Wednesday_Lunch": [
+            "🥘 Spinach and feta omelette"
+          ],
+          "Wednesday_Dinner": [
+            "🥘 Salmon, rice and greens"
+          ],
+          "Wednesday_Snack": [
+            "🍅 Plain yoghurt"
+          ],
+          "Thursday_Breakfast": [
+            "🥘 Soft eggs on rye"
+          ],
+          "Thursday_Dinner": [
+            "🥘 Bean chilli"
+          ],
+          "Friday_Breakfast": [
+            "🥘 Overnight oats with yoghurt"
+          ],
+          "Friday_Lunch": [
+            "🥘 Spinach and feta omelette"
+          ],
+          "Friday_Dinner": [
+            "🥘 Shakshuka"
+          ],
+          "Friday_Snack": [
+            "🍅 Plain yoghurt"
+          ],
+          "Saturday_Breakfast": [
+            "🥘 Soft eggs on rye"
+          ],
+          "Saturday_Dinner": [
+            "🥘 Saturday market soup"
+          ],
+          "Saturday_Snack": [
+            "🍅 Plain yoghurt"
+          ],
+          "Sunday_Breakfast": [
+            "🥘 Soft eggs on rye"
+          ],
+          "Sunday_Dinner": [
+            "🥘 Roast chicken, salted the day before"
+          ],
+          "Thursday_Lunch": [
+            "🥘 Agnes's beef and barley stew"
+          ]
+        },
+        "manualGroceries": [],
+        "manualNonFood": [],
+        "week": "2025-12-29",
+        "cart": {
+          "week": "2025-12-29",
+          "ticked": {
+            "04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/🍅 Chicken thighs.md": true
+          },
+          "adjust": {
+            "04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/🍅 White beans.md": 0
+          },
+          "hidden": {
+            "04 - Resources/2. 🗄️ Reference Library/4. 🌿 Health & Body/Ingredients/🍅 Tomato purée.md": true
+          }
+        },
+        "future": {
+          "2026-01-05": {}
+        },
+        "manualPharmacy": [
+          "💊 Vitamin D"
+        ]
+      },
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Phases",
+      "example": [
+        "Block 1",
+        "Deload",
+        "Block 2",
+        "Summer",
+        "Block 3",
+        "Testing week",
+        "Winter"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Phase_Starts",
+      "example": [
+        "2025-01-01",
+        "2025-03-24",
+        "2025-03-31",
+        "2025-06-30",
+        "2025-09-01",
+        "2025-11-17",
+        "2025-11-24"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Mesocycle_Week",
+      "example": "Winter",
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 1_Monday",
+      "example": [
+        "[[🏋️ Block 1 - Lower A, squat day]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 1_Wednesday",
+      "example": [
+        "[[🏋️ Block 1 - Upper, press and pull]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 1_Friday",
+      "example": [
+        "[[🏋️ Block 1 - Lower B, deadlift day]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 1_Saturday",
+      "example": [
+        "[[🏋️ Saturday bouldering - volume]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Deload_Monday",
+      "example": [
+        "[[🏋️ Deload week]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Deload_Wednesday",
+      "example": [
+        "[[🏋️ Deload week]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Deload_Friday",
+      "example": [
+        "[[🏋️ Deload week]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Deload_Saturday",
+      "example": [
+        "[[🏋️ Saturday bouldering - slabs and open hands]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 2_Monday",
+      "example": [
+        "[[🏋️ Block 2 - Front squat day]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 2_Wednesday",
+      "example": [
+        "[[🏋️ Block 2 - Press day, no hanging]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 2_Friday",
+      "example": [
+        "[[🏋️ Block 2 - Hinge day with straps]]",
+        "[[🏋️ Finger rehabilitation, ten minutes]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 2_Saturday",
+      "example": [
+        "[[🏋️ Saturday bouldering - slabs and open hands]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 3_Monday",
+      "example": [
+        "[[🏋️ Block 3 - Squat day]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 3_Wednesday",
+      "example": [
+        "[[🏋️ Block 3 - Bench and pull]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 3_Friday",
+      "example": [
+        "[[🏋️ Block 3 - Deadlift day]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Block 3_Saturday",
+      "example": [
+        "[[🏋️ Saturday bouldering - volume]]",
+        "[[🏋️ Saturday bouldering - project session]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Summer_Monday",
+      "example": [
+        "[[🏋️ Summer A - full body]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Summer_Wednesday",
+      "example": [
+        "[[🏋️ Summer B - full body]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Summer_Friday",
+      "example": [
+        "[[🏋️ Friday conditioning]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Summer_Saturday",
+      "example": [
+        "[[🏋️ Saturday bouldering - slabs and open hands]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Testing week_Monday",
+      "example": [
+        "[[🏋️ Testing week]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Testing week_Wednesday",
+      "example": [
+        "[[🏋️ Testing week]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Testing week_Friday",
+      "example": [
+        "[[🏋️ Testing week]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Testing week_Saturday",
+      "example": [
+        "[[🏋️ Saturday bouldering - project session]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Winter_Monday",
+      "example": [
+        "[[🏋️ Block 1 - Lower A, squat day]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Winter_Wednesday",
+      "example": [
+        "[[🏋️ Block 1 - Upper, press and pull]]",
+        "[[🏋️ Deload week]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Winter_Friday",
+      "example": [
+        "[[🏋️ Block 1 - Lower B, deadlift day]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "03 - Areas/1. 🏋️ Health/2. Fitness/2. Training plan.md",
+      "key": "Winter_Saturday",
+      "example": [
+        "[[🏋️ Saturday bouldering - project session]]"
+      ],
+      "label": "example value"
+    },
+    {
+      "path": "99 - Meta/2. Templates/2. 🗺️ Areas/4. 💰 Finances/Template - Expense.md",
+      "key": "Bank Account",
+      "example": [
+        "Harbour Mutual current"
+      ],
+      "label": "bank accounts",
+      "to": [
+        "Main account"
+      ]
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/3. Real Estate Protocol.md",
+      "key": "Directive_1",
+      "example": "Renting from Henrik is the plan for now, not a failure to plan. Flat hunting starts in 2027, after the sabbatical: agreed with Jonas on 28 December 2025.\nThe rent is 1,440 a month, 720 each, paid from the joint account on the 1st.",
+      "label": "money rules"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/3. Real Estate Protocol.md",
+      "key": "Directive_2",
+      "example": "The deposit does not come out of the sabbatical fund. Both cannot be spent.\nA mortgage has to leave room for four months away from work.\nAsk for the service charge before looking at the view.",
+      "label": "money rules"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/3. Real Estate Protocol.md",
+      "key": "Exit_Strategy",
+      "example": "Look at the question again on 10 January 2027, with both timelines on the table.\nLeaving Lindgate Street takes three months' notice in writing, to the end of a month. The deposit comes back within six weeks.",
+      "label": "money rules"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/4. Stocks & Equities Protocol.md",
+      "key": "Directive_1",
+      "example": "The sabbatical fund comes first: 18,000 by the end of 2025, reached in December. The deposit for a flat and shares cannot both come out of it.\nThe pension (250) and the buffer (150) go out by standing order on the 28th, the day after salary, and are not counted in the savings rate.",
+      "label": "money rules"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/4. Stocks & Equities Protocol.md",
+      "key": "Directive_2",
+      "example": "Nothing goes into shares that the sabbatical may need: four months away from work, from September 2026.\nFunds before single shares, and single shares only with money she can lose, at most 5% of the plan.",
+      "label": "money rules"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/4. Stocks & Equities Protocol.md",
+      "key": "Exit_Strategy",
+      "example": "Look at it again after the sabbatical, in January 2027, with the flat question: one decision about both.",
+      "label": "money rules"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/5. Crypto & Web3 Protocol.md",
+      "key": "Directive_1",
+      "example": "None held, and none planned. The sabbatical fund comes first, and the flat after it.\nA loss weighs more than the same gain for her: once the fund's balance became her reference point, every withdrawal felt like a loss.",
+      "label": "money rules"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/5. Crypto & Web3 Protocol.md",
+      "key": "Directive_2",
+      "example": "If ever: only money that would not change her life if it went to zero, and never more than 5% of everything she has.\nOnly the largest coins, bought by hand, kept on a wallet she controls.",
+      "label": "money rules"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/5. Crypto & Web3 Protocol.md",
+      "key": "Directive_3",
+      "example": "No lending, staking or yield products: she does not understand their risks well enough.\nNever borrow to buy, and never touch the sabbatical fund or the buffer for it.",
+      "label": "money rules"
+    },
+    {
+      "path": "03 - Areas/4. 💰 Finances/3. Wealth Management/5. Crypto & Web3 Protocol.md",
+      "key": "Exit_Strategy",
+      "example": "Look at it again in January 2027, with the flat and the shares: one decision about all three.",
+      "label": "money rules"
+    },
+    {
+      "path": "03 - Areas/5. 🏡 Home & Environment/1. Household Admin/1. House Manual Hub.md",
+      "key": "custom_cards",
+      "example": [
+        {
+          "title": "The building",
+          "icon": "🏢",
+          "color": "#10b981",
+          "items": [
+            {
+              "label": "Neighbour below, second floor",
+              "value": "[[Edith Brouwer]]",
+              "type": "contact"
+            },
+            {
+              "label": "Landlord",
+              "value": "By e-mail only. A reply within a week, usually on a Sunday.",
+              "type": "standard"
+            },
+            {
+              "label": "Meter cupboard",
+              "value": "Ground floor, left of the stairs. Ours is the third meter.",
+              "type": "standard"
+            },
+            {
+              "label": "Stairwell light",
+              "value": "On a timer that gives you two floors of the three",
+              "type": "standard"
+            }
+          ]
+        },
+        {
+          "title": "Pallet, when we are away",
+          "icon": "🐈",
+          "color": "#f472b6",
+          "items": [
+            {
+              "label": "Who feeds her",
+              "value": "[[Edith Brouwer]]",
+              "type": "contact"
+            },
+            {
+              "label": "Vet",
+              "value": "[[🏥 Marsh End Veterinary Practice]]",
+              "type": "contact"
+            },
+            {
+              "label": "Food",
+              "value": "Soft pouches since the teeth came out in April",
+              "type": "standard"
+            },
+            {
+              "label": "Where she sleeps",
+              "value": "On the radiator, or the kitchen window shelf",
+              "type": "standard"
+            }
+          ]
+        }
+      ],
+      "label": "example value"
+    }
+  ]
+}

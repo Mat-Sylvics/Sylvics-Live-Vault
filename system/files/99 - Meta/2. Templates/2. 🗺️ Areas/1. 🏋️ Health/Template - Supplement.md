@@ -10,7 +10,7 @@ Timing:
 Inventory_Count: 30
 Price: 1
 Favorite: false
-cover: "https://images.unsplash.com/photo-1584308666744-24d5e47854be?q=80&w=2070&auto=format&fit=crop"
+cover: ""
 cssclasses:
   - dashboard
 sylvics-fullscreen: true

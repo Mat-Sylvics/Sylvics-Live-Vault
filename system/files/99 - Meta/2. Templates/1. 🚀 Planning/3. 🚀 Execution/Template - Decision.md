@@ -1,17 +1,17 @@
 ---
-Urgency: '""'
-Importance: '""'
-ProsCons: '""'
+Urgency: ''
+Importance: ''
+ProsCons: ''
 tags:
   - decision
 Decision_Status: 📥 Inbox
 date: 
-Inspiration: '""'
-dilemma: '""'
-outcome: '""'
-Consequences: '""'
-Lessons_Learned: '""'
-Decision_Quality: '""'
+Inspiration: ''
+dilemma: ''
+outcome: ''
+Consequences: ''
+Lessons_Learned: ''
+Decision_Quality: ''
 Analysis_Stage: ⚪ Unanalyzed
 Dashboard_Prefix: DECISION
 Related_Notes: []
